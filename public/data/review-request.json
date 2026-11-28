@@ -8,7 +8,7 @@
       "game_id": "2026_12_ATL_MIN",
       "home_qb_name": "Kirk Cousins",
       "home_team": "MIN",
-      "home_win_probability": 0.5474305737448683,
+      "home_win_probability": 0.5515337855317851,
       "qb_probability_match": true
     },
     {
@@ -18,7 +18,7 @@
       "game_id": "2026_12_BAL_HOU",
       "home_qb_name": "C.J. Stroud",
       "home_team": "HOU",
-      "home_win_probability": 0.5768951640551295,
+      "home_win_probability": 0.5772234319533127,
       "qb_probability_match": true
     },
     {
@@ -28,7 +28,7 @@
       "game_id": "2026_12_NO_CIN",
       "home_qb_name": "Joe Burrow",
       "home_team": "CIN",
-      "home_win_probability": 0.7161876947744513,
+      "home_win_probability": 0.7084026584233718,
       "qb_probability_match": true
     },
     {
@@ -38,7 +38,7 @@
       "game_id": "2026_12_NYG_IND",
       "home_qb_name": "Anthony Richardson",
       "home_team": "IND",
-      "home_win_probability": 0.4635952599548113,
+      "home_win_probability": 0.47062038219770136,
       "qb_probability_match": true
     },
     {
@@ -48,7 +48,7 @@
       "game_id": "2026_12_NYJ_MIA",
       "home_qb_name": "Kyle McCord",
       "home_team": "MIA",
-      "home_win_probability": 0.33865850210113413,
+      "home_win_probability": 0.34332463134258195,
       "qb_probability_match": true
     },
     {
@@ -58,7 +58,7 @@
       "game_id": "2026_12_TEN_JAX",
       "home_qb_name": "Trevor Lawrence",
       "home_team": "JAX",
-      "home_win_probability": 0.6887404788350411,
+      "home_win_probability": 0.683776270682209,
       "qb_probability_match": true
     },
     {
@@ -66,9 +66,9 @@
       "away_team": "NE",
       "final_lock_at": "2026-11-29T19:35:00+00:00",
       "game_id": "2026_12_NE_LAC",
-      "home_qb_name": "Justin Herbert",
+      "home_qb_name": "DJ Uiagalelei",
       "home_team": "LAC",
-      "home_win_probability": 0.3824717093932108,
+      "home_win_probability": 0.37996053349204484,
       "qb_probability_match": true
     },
     {
@@ -76,9 +76,9 @@
       "away_team": "SEA",
       "final_lock_at": "2026-11-29T19:55:00+00:00",
       "game_id": "2026_12_SEA_SF",
-      "home_qb_name": "Brock Purdy",
+      "home_qb_name": "Mac Jones",
       "home_team": "SF",
-      "home_win_probability": 0.6322426853626942,
+      "home_win_probability": 0.5443616046676424,
       "qb_probability_match": true
     },
     {
@@ -88,7 +88,7 @@
       "game_id": "2026_12_WAS_ARI",
       "home_qb_name": "Josh Johnson",
       "home_team": "ARI",
-      "home_win_probability": 0.45291111836785836,
+      "home_win_probability": 0.4621650232322295,
       "qb_probability_match": true
     },
     {
@@ -98,7 +98,7 @@
       "game_id": "2026_12_LV_CLE",
       "home_qb_name": "Deshaun Watson",
       "home_team": "CLE",
-      "home_win_probability": 0.64651674430257,
+      "home_win_probability": 0.6315178773989755,
       "qb_probability_match": true
     },
     {
@@ -108,11 +108,11 @@
       "game_id": "2026_12_CAR_TB",
       "home_qb_name": "Baker Mayfield",
       "home_team": "TB",
-      "home_win_probability": 0.5333828955579943,
+      "home_win_probability": 0.5415897655090408,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-11-27T19:58:29.750320+00:00",
+  "generated_at": "2026-11-28T18:57:56.861228+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 12,

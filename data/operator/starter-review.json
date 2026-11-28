@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-11-27T19:58:29.750320+00:00",
-  "draft_sha256": "79a27b9cede34341ad8e8a71222878a05f60e6d5e6a1226520fe27e27fa3f91c",
+  "cutoff": "2026-11-28T18:57:56.861228+00:00",
+  "draft_sha256": "9adf7f8e8905c5b8cb6bd286fa1686a9f275af4094f2fed399d1ec649b882f88",
   "games": {
     "2026_12_ATL_MIN": {
       "approved": false,
@@ -47,8 +47,8 @@
       "away_qb_id": "00-0039851",
       "away_qb_name": "Drake Maye",
       "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0036355",
-      "home_qb_name": "Justin Herbert",
+      "home_qb_id": "00-0040464",
+      "home_qb_name": "DJ Uiagalelei",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
@@ -87,8 +87,8 @@
       "away_qb_id": "00-0034869",
       "away_qb_name": "Sam Darnold",
       "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0037834",
-      "home_qb_name": "Brock Purdy",
+      "home_qb_id": "00-0036972",
+      "home_qb_name": "Mac Jones",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
