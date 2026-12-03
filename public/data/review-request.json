@@ -8,7 +8,7 @@
       "game_id": "2026_13_KC_LA",
       "home_qb_name": "Matthew Stafford",
       "home_team": "LA",
-      "home_win_probability": 0.5463666079451003,
+      "home_win_probability": 0.5463666057522277,
       "qb_probability_match": true
     },
     {
@@ -18,7 +18,7 @@
       "game_id": "2026_13_CIN_CLE",
       "home_qb_name": "Shedeur Sanders",
       "home_team": "CLE",
-      "home_win_probability": 0.2665598507249868,
+      "home_win_probability": 0.2665599263558811,
       "qb_probability_match": true
     },
     {
@@ -28,7 +28,7 @@
       "game_id": "2026_13_DET_ATL",
       "home_qb_name": "Michael Penix Jr.",
       "home_team": "ATL",
-      "home_win_probability": 0.3221688432040955,
+      "home_win_probability": 0.32216887488230705,
       "qb_probability_match": true
     },
     {
@@ -38,7 +38,7 @@
       "game_id": "2026_13_GB_NO",
       "home_qb_name": "Spencer Rattler",
       "home_team": "NO",
-      "home_win_probability": 0.3580403188799066,
+      "home_win_probability": 0.35804037461939675,
       "qb_probability_match": true
     },
     {
@@ -48,7 +48,7 @@
       "game_id": "2026_13_JAX_CHI",
       "home_qb_name": "Caleb Williams",
       "home_team": "CHI",
-      "home_win_probability": 0.4771714165043026,
+      "home_win_probability": 0.47717140556645476,
       "qb_probability_match": true
     },
     {
@@ -58,7 +58,7 @@
       "game_id": "2026_13_LAC_TB",
       "home_qb_name": "Baker Mayfield",
       "home_team": "TB",
-      "home_win_probability": 0.6394674939865603,
+      "home_win_probability": 0.63946726088442,
       "qb_probability_match": true
     },
     {
@@ -68,7 +68,7 @@
       "game_id": "2026_13_SF_NYG",
       "home_qb_name": "J.J. McCarthy",
       "home_team": "NYG",
-      "home_win_probability": 0.33509763230244805,
+      "home_win_probability": 0.33509767273760915,
       "qb_probability_match": true
     },
     {
@@ -78,7 +78,7 @@
       "game_id": "2026_13_WAS_TEN",
       "home_qb_name": "Cam Ward",
       "home_team": "TEN",
-      "home_win_probability": 0.37430526356079225,
+      "home_win_probability": 0.37430526341770304,
       "qb_probability_match": true
     },
     {
@@ -88,7 +88,7 @@
       "game_id": "2026_13_MIA_DEN",
       "home_qb_name": "Bo Nix",
       "home_team": "DEN",
-      "home_win_probability": 0.6950084143591093,
+      "home_win_probability": 0.6950082584496622,
       "qb_probability_match": true
     },
     {
@@ -98,7 +98,7 @@
       "game_id": "2026_13_PHI_ARI",
       "home_qb_name": "Carson Beck",
       "home_team": "ARI",
-      "home_win_probability": 0.4066697080840204,
+      "home_win_probability": 0.406669833241919,
       "qb_probability_match": true
     },
     {
@@ -108,7 +108,7 @@
       "game_id": "2026_13_BUF_NE",
       "home_qb_name": "Tommy DeVito",
       "home_team": "NE",
-      "home_win_probability": 0.4587447967701397,
+      "home_win_probability": 0.45734194261825933,
       "qb_probability_match": true
     },
     {
@@ -118,7 +118,7 @@
       "game_id": "2026_13_CAR_MIN",
       "home_qb_name": "Kirk Cousins",
       "home_team": "MIN",
-      "home_win_probability": 0.45056268917966436,
+      "home_win_probability": 0.45056270433123125,
       "qb_probability_match": true
     },
     {
@@ -128,7 +128,7 @@
       "game_id": "2026_13_HOU_PIT",
       "home_qb_name": "Mason Rudolph",
       "home_team": "PIT",
-      "home_win_probability": 0.5920423367335749,
+      "home_win_probability": 0.592042443582418,
       "qb_probability_match": true
     },
     {
@@ -138,11 +138,11 @@
       "game_id": "2026_13_DAL_SEA",
       "home_qb_name": "Sam Darnold",
       "home_team": "SEA",
-      "home_win_probability": 0.47451777263124933,
+      "home_win_probability": 0.47451776837507775,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-02T09:01:33.826239+00:00",
+  "generated_at": "2026-12-03T13:21:57.770734+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 13,
