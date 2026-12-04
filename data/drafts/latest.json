@@ -1,34 +1,15 @@
 {
-  "cutoff": "2026-12-03T13:21:57.770734+00:00",
-  "data_fetched_at": "2026-12-03T13:19:25.581584+00:00",
+  "cutoff": "2026-12-04T19:45:54.670658+00:00",
+  "data_fetched_at": "2026-12-04T19:42:13.430517+00:00",
   "data_quality": {
-    "games": 2406,
+    "games": 2407,
     "mature_results_missing": 0,
-    "pbp_rows": 420594,
+    "pbp_rows": 420759,
     "qb_coverage": 1.0,
     "source_week": 22,
     "teams": 32
   },
   "forecasts": [
-    {
-      "away_qb_id": "00-0033873",
-      "away_qb_name": "Patrick Mahomes",
-      "away_team": "KC",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-03T23:45:00+00:00",
-      "game_id": "2026_13_KC_LA",
-      "gameday": "2026-12-03",
-      "home_qb_id": "00-0026498",
-      "home_qb_name": "Matthew Stafford",
-      "home_team": "LA",
-      "home_win_probability": 0.5463666057522277,
-      "kickoff": "2026-12-04T01:15:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0033873",
-      "probability_home_qb_id": "00-0026498",
-      "week": 13
-    },
     {
       "away_qb_id": "00-0036442",
       "away_qb_name": "Joe Burrow",
@@ -190,14 +171,14 @@
       "final_lock_at": "2026-12-06T19:35:00+00:00",
       "game_id": "2026_13_PHI_ARI",
       "gameday": "2026-12-06",
-      "home_qb_id": "00-0041561",
-      "home_qb_name": "Carson Beck",
+      "home_qb_id": "00-0039577",
+      "home_qb_name": "Kedon Slovis",
       "home_team": "ARI",
-      "home_win_probability": 0.406669833241919,
+      "home_win_probability": 0.45679430767885704,
       "kickoff": "2026-12-06T21:05:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0039398",
-      "probability_home_qb_id": "00-0041561",
+      "probability_home_qb_id": "00-0039577",
       "week": 13
     },
     {
@@ -278,9 +259,9 @@
     }
   ],
   "input_hashes": {
-    "schedule_rows": "a1b8ddcee7aa72968cc2dd940ceb9101e9965b2cf8eef9e5580ae588333404e7",
+    "schedule_rows": "d8b51291fe6ad828313f8647ed928522f358415ede90faadf5af4d43214c3fc1",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "28e2f9eba04a4fae0555e51a9727d0ca771d418897a6f1edaa80e82d80c6973f"
+    "season_forecast_input": "cdf09bcc0569efb59987aeaa4fac19551f08423635e211ac71a6f1c6501fb54c"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",

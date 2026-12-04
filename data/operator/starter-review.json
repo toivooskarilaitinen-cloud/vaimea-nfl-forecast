@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-03T13:21:57.770734+00:00",
-  "draft_sha256": "bfd17811d1cf5e4ce9750e1c112d7649a0a47a0ef11528597647ce0bcfd60dc1",
+  "cutoff": "2026-12-04T19:45:54.670658+00:00",
+  "draft_sha256": "afd2d7903dd691a2b7e6222e6befb9032cbb3840f7f66fc2d9f80d858da2a22d",
   "games": {
     "2026_13_BUF_NE": {
       "approved": false,
@@ -82,16 +82,6 @@
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
-    "2026_13_KC_LA": {
-      "approved": false,
-      "away_qb_id": "00-0033873",
-      "away_qb_name": "Patrick Mahomes",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0026498",
-      "home_qb_name": "Matthew Stafford",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
     "2026_13_LAC_TB": {
       "approved": false,
       "away_qb_id": "00-0040464",
@@ -117,8 +107,8 @@
       "away_qb_id": "00-0039398",
       "away_qb_name": "Joe Milton III",
       "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0041561",
-      "home_qb_name": "Carson Beck",
+      "home_qb_id": "00-0039577",
+      "home_qb_name": "Kedon Slovis",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
