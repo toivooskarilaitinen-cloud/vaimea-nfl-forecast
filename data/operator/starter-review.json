@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-04T19:45:54.670658+00:00",
-  "draft_sha256": "afd2d7903dd691a2b7e6222e6befb9032cbb3840f7f66fc2d9f80d858da2a22d",
+  "cutoff": "2026-12-05T19:18:00.914705+00:00",
+  "draft_sha256": "d4ad536553b084024041340180f86d3b7e11e8def497a467f5596f3993a19818",
   "games": {
     "2026_13_BUF_NE": {
       "approved": false,
@@ -84,8 +84,8 @@
     },
     "2026_13_LAC_TB": {
       "approved": false,
-      "away_qb_id": "00-0040464",
-      "away_qb_name": "DJ Uiagalelei",
+      "away_qb_id": "00-0036355",
+      "away_qb_name": "Justin Herbert",
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0034855",
       "home_qb_name": "Baker Mayfield",
