@@ -1,76 +1,6 @@
 {
-  "approval_deadline": "2026-12-06T16:30:00+00:00",
+  "approval_deadline": "2026-12-06T19:35:00+00:00",
   "games": [
-    {
-      "away_qb_name": "Joe Burrow",
-      "away_team": "CIN",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_CIN_CLE",
-      "home_qb_name": "Shedeur Sanders",
-      "home_team": "CLE",
-      "home_win_probability": 0.2677221133378833,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jared Goff",
-      "away_team": "DET",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_DET_ATL",
-      "home_qb_name": "Michael Penix Jr.",
-      "home_team": "ATL",
-      "home_win_probability": 0.3243476977875558,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jordan Love",
-      "away_team": "GB",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_GB_NO",
-      "home_qb_name": "Spencer Rattler",
-      "home_team": "NO",
-      "home_win_probability": 0.3597191285231702,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Trevor Lawrence",
-      "away_team": "JAX",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_JAX_CHI",
-      "home_qb_name": "Caleb Williams",
-      "home_team": "CHI",
-      "home_win_probability": 0.4797931831206719,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Justin Herbert",
-      "away_team": "LAC",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_LAC_TB",
-      "home_qb_name": "Baker Mayfield",
-      "home_team": "TB",
-      "home_win_probability": 0.5616343911407039,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Brock Purdy",
-      "away_team": "SF",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_SF_NYG",
-      "home_qb_name": "J.J. McCarthy",
-      "home_team": "NYG",
-      "home_win_probability": 0.33483294361541727,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jayden Daniels",
-      "away_team": "WAS",
-      "final_lock_at": "2026-12-06T16:30:00+00:00",
-      "game_id": "2026_13_WAS_TEN",
-      "home_qb_name": "Cam Ward",
-      "home_team": "TEN",
-      "home_win_probability": 0.37801371567008296,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "Kyle McCord",
       "away_team": "MIA",
@@ -132,7 +62,7 @@
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-05T19:18:00.914705+00:00",
+  "generated_at": "2026-12-06T19:19:11.063194+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 13,
