@@ -1,10 +1,10 @@
 {
-  "cutoff": "2026-12-08T00:34:10.075508+00:00",
-  "data_fetched_at": "2026-12-08T00:29:17.841256+00:00",
+  "cutoff": "2026-12-08T22:25:28.072575+00:00",
+  "data_fetched_at": "2026-12-08T22:21:36.954193+00:00",
   "data_quality": {
-    "games": 2419,
+    "games": 2420,
     "mature_results_missing": 0,
-    "pbp_rows": 422806,
+    "pbp_rows": 422963,
     "qb_coverage": 1.0,
     "source_week": 22,
     "teams": 32
@@ -299,7 +299,7 @@
   "input_hashes": {
     "schedule_rows": "345a5d17aebe27be79c59e5316262fa7648e8b8fbade781109274a20f8fd0b47",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "61efeb82ecd40f34af3a453d6797ddbc5f52e06058f21e0ebeeaca7745c7bfc8"
+    "season_forecast_input": "c6ea3b44cb28fe58397f26dfa90c5b02cb04a3d46257ce4e8d556ce63522c4ed"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",
