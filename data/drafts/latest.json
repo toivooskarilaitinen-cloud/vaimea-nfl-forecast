@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-10T01:32:12.554053+00:00",
-  "data_fetched_at": "2026-12-10T01:28:27.396838+00:00",
+  "cutoff": "2026-12-11T04:27:54.712660+00:00",
+  "data_fetched_at": "2026-12-11T04:22:24.947341+00:00",
   "data_quality": {
     "games": 2420,
     "mature_results_missing": 0,
@@ -10,25 +10,6 @@
     "teams": 32
   },
   "forecasts": [
-    {
-      "away_qb_id": "00-0029604",
-      "away_qb_name": "Kirk Cousins",
-      "away_team": "MIN",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-10T23:45:00+00:00",
-      "game_id": "2026_14_MIN_NE",
-      "gameday": "2026-12-10",
-      "home_qb_id": "00-0038476",
-      "home_qb_name": "Tommy DeVito",
-      "home_team": "NE",
-      "home_win_probability": 0.5404356918212483,
-      "kickoff": "2026-12-11T01:15:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0029604",
-      "probability_home_qb_id": "00-0038476",
-      "week": 14
-    },
     {
       "away_qb_id": "00-0027973",
       "away_qb_name": "Andy Dalton",
@@ -60,7 +41,7 @@
       "home_qb_id": "00-0040014",
       "home_qb_name": "Kyle McCord",
       "home_team": "MIA",
-      "home_win_probability": 0.32178189440872557,
+      "home_win_probability": 0.3217818944087255,
       "kickoff": "2026-12-13T18:00:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0039918",
@@ -174,7 +155,7 @@
       "home_qb_id": "00-0033119",
       "home_qb_name": "Jacoby Brissett",
       "home_team": "BAL",
-      "home_win_probability": 0.5634737414689032,
+      "home_win_probability": 0.5634737414689033,
       "kickoff": "2026-12-13T18:00:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0034855",
@@ -299,7 +280,7 @@
   "input_hashes": {
     "schedule_rows": "75ce2b36d2cdec2958c09876dc049539c4440ecee5c1345f9ec8ef172946dd9c",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "81cd0dc34bb31ce4046fdfad26cb807870e212cdfc66d94b37313aa4360181e9"
+    "season_forecast_input": "8864f6e062f1f74226c63650c0c1abe4e97bf7d29cad0f1a9c63b78b9beb113f"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",

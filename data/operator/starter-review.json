@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-10T01:32:12.554053+00:00",
-  "draft_sha256": "da0e729e5aebb33d02d978bab0ad7cf0e4b1d45db70e11f6d712f73e12154db4",
+  "cutoff": "2026-12-11T04:27:54.712660+00:00",
+  "draft_sha256": "3a733c11034b9f408ef660ba649e0c7106caab726a4d32673dca0cfcae9536a4",
   "games": {
     "2026_14_ATL_CLE": {
       "approved": false,
@@ -89,16 +89,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0037834",
       "home_qb_name": "Brock Purdy",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_14_MIN_NE": {
-      "approved": false,
-      "away_qb_id": "00-0029604",
-      "away_qb_name": "Kirk Cousins",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0038476",
-      "home_qb_name": "Tommy DeVito",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
