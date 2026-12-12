@@ -8,7 +8,7 @@
       "game_id": "2026_14_ATL_CLE",
       "home_qb_name": "Shedeur Sanders",
       "home_team": "CLE",
-      "home_win_probability": 0.5188819907843734,
+      "home_win_probability": 0.5165467504264482,
       "qb_probability_match": true
     },
     {
@@ -18,7 +18,7 @@
       "game_id": "2026_14_CHI_MIA",
       "home_qb_name": "Kyle McCord",
       "home_team": "MIA",
-      "home_win_probability": 0.3217818944087255,
+      "home_win_probability": 0.3273781565353955,
       "qb_probability_match": true
     },
     {
@@ -28,7 +28,7 @@
       "game_id": "2026_14_DEN_NYJ",
       "home_qb_name": "Geno Smith",
       "home_team": "NYJ",
-      "home_win_probability": 0.549003658113726,
+      "home_win_probability": 0.5517191899004493,
       "qb_probability_match": true
     },
     {
@@ -38,7 +38,7 @@
       "game_id": "2026_14_HOU_WAS",
       "home_qb_name": "Jayden Daniels",
       "home_team": "WAS",
-      "home_win_probability": 0.5670353870599608,
+      "home_win_probability": 0.5577117155291448,
       "qb_probability_match": true
     },
     {
@@ -48,7 +48,7 @@
       "game_id": "2026_14_IND_PHI",
       "home_qb_name": "Joe Milton III",
       "home_team": "PHI",
-      "home_win_probability": 0.5872825185322335,
+      "home_win_probability": 0.5870012378066379,
       "qb_probability_match": true
     },
     {
@@ -58,7 +58,7 @@
       "game_id": "2026_14_KC_CIN",
       "home_qb_name": "Joe Burrow",
       "home_team": "CIN",
-      "home_win_probability": 0.5763407985817166,
+      "home_win_probability": 0.5790143193335274,
       "qb_probability_match": true
     },
     {
@@ -68,7 +68,7 @@
       "game_id": "2026_14_NO_CAR",
       "home_qb_name": "Bryce Young",
       "home_team": "CAR",
-      "home_win_probability": 0.6682662290421093,
+      "home_win_probability": 0.660448961150009,
       "qb_probability_match": true
     },
     {
@@ -78,7 +78,7 @@
       "game_id": "2026_14_TB_BAL",
       "home_qb_name": "Jacoby Brissett",
       "home_team": "BAL",
-      "home_win_probability": 0.5634737414689033,
+      "home_win_probability": 0.5621696710619962,
       "qb_probability_match": true
     },
     {
@@ -88,7 +88,7 @@
       "game_id": "2026_14_TEN_DET",
       "home_qb_name": "Jared Goff",
       "home_team": "DET",
-      "home_win_probability": 0.7160390400651748,
+      "home_win_probability": 0.7139204293032735,
       "qb_probability_match": true
     },
     {
@@ -98,7 +98,7 @@
       "game_id": "2026_14_LAC_LV",
       "home_qb_name": "Fernando Mendoza",
       "home_team": "LV",
-      "home_win_probability": 0.5755832406432662,
+      "home_win_probability": 0.5754274562028086,
       "qb_probability_match": true
     },
     {
@@ -108,7 +108,7 @@
       "game_id": "2026_14_LA_SF",
       "home_qb_name": "Brock Purdy",
       "home_team": "SF",
-      "home_win_probability": 0.663467120935904,
+      "home_win_probability": 0.6601181006316142,
       "qb_probability_match": true
     },
     {
@@ -118,7 +118,7 @@
       "game_id": "2026_14_NYG_SEA",
       "home_qb_name": "Sam Darnold",
       "home_team": "SEA",
-      "home_win_probability": 0.7425423906687844,
+      "home_win_probability": 0.7377475774676893,
       "qb_probability_match": true
     },
     {
@@ -128,7 +128,7 @@
       "game_id": "2026_14_BUF_GB",
       "home_qb_name": "Jordan Love",
       "home_team": "GB",
-      "home_win_probability": 0.575521768620186,
+      "home_win_probability": 0.5782969666064968,
       "qb_probability_match": true
     },
     {
@@ -138,11 +138,11 @@
       "game_id": "2026_14_PIT_JAX",
       "home_qb_name": "Trevor Lawrence",
       "home_team": "JAX",
-      "home_win_probability": 0.44827685252551425,
+      "home_win_probability": 0.45157582815794894,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-11T04:27:54.712660+00:00",
+  "generated_at": "2026-12-12T04:12:50.463069+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 14,
