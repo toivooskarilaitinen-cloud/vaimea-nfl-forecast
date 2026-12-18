@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-17T17:12:23+00:00",
+  "as_of": "2026-12-18T16:45:31+00:00",
   "model_version": "0.1.1",
   "playoff_format": "NFL_14_team_reseed_v1",
   "playoff_matchups": [
     {
       "away_team": "ATL",
-      "bye_home_win_probability": 0.5240014949660545,
+      "bye_home_win_probability": 0.5240014949660544,
       "home_team": "ARI",
       "home_win_probability": 0.4868905127786492,
-      "neutral_win_probability": 0.44612856383806493
+      "neutral_win_probability": 0.44612856383806476
     },
     {
       "away_team": "BAL",
@@ -224,7 +224,7 @@
       "away_team": "ARI",
       "bye_home_win_probability": 0.6291870131111467,
       "home_team": "ATL",
-      "home_win_probability": 0.5939215518593898,
+      "home_win_probability": 0.59392155185939,
       "neutral_win_probability": 0.5538714361619352
     },
     {
@@ -274,7 +274,7 @@
       "bye_home_win_probability": 0.5629280641769422,
       "home_team": "ATL",
       "home_win_probability": 0.5261073000410217,
-      "neutral_win_probability": 0.48516655519442625
+      "neutral_win_probability": 0.48516655519442636
     },
     {
       "away_team": "DEN",
@@ -351,7 +351,7 @@
       "bye_home_win_probability": 0.6535381582541145,
       "home_team": "ATL",
       "home_win_probability": 0.619186894951779,
-      "neutral_win_probability": 0.5798659150210602
+      "neutral_win_probability": 0.5798659150210603
     },
     {
       "away_team": "MIN",
@@ -425,9 +425,9 @@
     },
     {
       "away_team": "TEN",
-      "bye_home_win_probability": 0.6782573206655018,
+      "bye_home_win_probability": 0.6782573206655019,
       "home_team": "ATL",
-      "home_win_probability": 0.6450257204712022,
+      "home_win_probability": 0.6450257204712023,
       "neutral_win_probability": 0.6066779630053051
     },
     {
@@ -530,7 +530,7 @@
     },
     {
       "away_team": "JAX",
-      "bye_home_win_probability": 0.6193557583185945,
+      "bye_home_win_probability": 0.6193557583185942,
       "home_team": "BAL",
       "home_win_probability": 0.5837738335870387,
       "neutral_win_probability": 0.5434921580629178
@@ -581,7 +581,7 @@
       "away_team": "NE",
       "bye_home_win_probability": 0.5417872207399502,
       "home_team": "BAL",
-      "home_win_probability": 0.5047523292454855,
+      "home_win_probability": 0.5047523292454854,
       "neutral_win_probability": 0.4638468124554834
     },
     {
@@ -882,7 +882,7 @@
       "away_team": "ATL",
       "bye_home_win_probability": 0.6020177274806949,
       "home_team": "CAR",
-      "home_win_probability": 0.5659508931603294,
+      "home_win_probability": 0.5659508931603293,
       "neutral_win_probability": 0.5253467992836162
     },
     {
@@ -918,7 +918,7 @@
       "bye_home_win_probability": 0.6354679420884551,
       "home_team": "CAR",
       "home_win_probability": 0.6004204649250837,
-      "neutral_win_probability": 0.5605370423012636
+      "neutral_win_probability": 0.5605370423012638
     },
     {
       "away_team": "DAL",
@@ -1216,7 +1216,7 @@
     },
     {
       "away_team": "MIA",
-      "bye_home_win_probability": 0.6295228846459159,
+      "bye_home_win_probability": 0.6295228846459161,
       "home_team": "CHI",
       "home_win_probability": 0.5942687677456983,
       "neutral_win_probability": 0.5542271941023186
@@ -1394,7 +1394,7 @@
       "bye_home_win_probability": 0.712572125736574,
       "home_team": "CIN",
       "home_win_probability": 0.6812189766080874,
-      "neutral_win_probability": 0.6446270041134755
+      "neutral_win_probability": 0.6446270041134754
     },
     {
       "away_team": "JAX",
@@ -1421,7 +1421,7 @@
       "away_team": "LAC",
       "bye_home_win_probability": 0.6900991463059881,
       "home_team": "CIN",
-      "home_win_probability": 0.6574729668241027,
+      "home_win_probability": 0.6574729668241026,
       "neutral_win_probability": 0.619677029809203
     },
     {
@@ -1531,7 +1531,7 @@
     },
     {
       "away_team": "ATL",
-      "bye_home_win_probability": 0.5425313544945134,
+      "bye_home_win_probability": 0.5425313544945133,
       "home_team": "CLE",
       "home_win_probability": 0.5055017125931863,
       "neutral_win_probability": 0.4645924366520579
@@ -1573,7 +1573,7 @@
     },
     {
       "away_team": "DAL",
-      "bye_home_win_probability": 0.527767983472493,
+      "bye_home_win_probability": 0.5277679834724931,
       "home_team": "CLE",
       "home_win_probability": 0.49066522056648154,
       "neutral_win_probability": 0.44986432011886035
@@ -1604,7 +1604,7 @@
       "bye_home_win_probability": 0.5893207286560534,
       "home_team": "CLE",
       "home_win_probability": 0.552957684894182,
-      "neutral_win_probability": 0.5121857788232179
+      "neutral_win_probability": 0.5121857788232178
     },
     {
       "away_team": "IND",
@@ -1666,8 +1666,8 @@
       "away_team": "NE",
       "bye_home_win_probability": 0.44774399790218056,
       "home_team": "CLE",
-      "home_win_probability": 0.4113663391936364,
-      "neutral_win_probability": 0.3723390370751514
+      "home_win_probability": 0.4113663391936363,
+      "neutral_win_probability": 0.37233903707515126
     },
     {
       "away_team": "NO",
@@ -1790,14 +1790,14 @@
     },
     {
       "away_team": "CLE",
-      "bye_home_win_probability": 0.6256556773047564,
+      "bye_home_win_probability": 0.6256556773047562,
       "home_team": "DAL",
       "home_win_probability": 0.5902730749120262,
-      "neutral_win_probability": 0.5501356798811398
+      "neutral_win_probability": 0.5501356798811396
     },
     {
       "away_team": "DEN",
-      "bye_home_win_probability": 0.5858274056836414,
+      "bye_home_win_probability": 0.5858274056836413,
       "home_team": "DAL",
       "home_win_probability": 0.5493915572250363,
       "neutral_win_probability": 0.5085834532941936
@@ -1807,7 +1807,7 @@
       "bye_home_win_probability": 0.49848106496672717,
       "home_team": "DAL",
       "home_win_probability": 0.46142541828355055,
-      "neutral_win_probability": 0.42104598250151926
+      "neutral_win_probability": 0.4210459825015191
     },
     {
       "away_team": "GB",
@@ -1821,7 +1821,7 @@
       "bye_home_win_probability": 0.6370023374755377,
       "home_team": "DAL",
       "home_win_probability": 0.6020099903043732,
-      "neutral_win_probability": 0.5621695307184718
+      "neutral_win_probability": 0.5621695307184716
     },
     {
       "away_team": "IND",
@@ -1848,7 +1848,7 @@
       "away_team": "LA",
       "bye_home_win_probability": 0.605293133710842,
       "home_team": "DAL",
-      "home_win_probability": 0.5693107747028071,
+      "home_win_probability": 0.5693107747028069,
       "neutral_win_probability": 0.528759279258358
     },
     {
@@ -1863,18 +1863,18 @@
       "bye_home_win_probability": 0.6933611353268958,
       "home_team": "DAL",
       "home_win_probability": 0.660909631520092,
-      "neutral_win_probability": 0.6232756244285068
+      "neutral_win_probability": 0.6232756244285067
     },
     {
       "away_team": "MIA",
       "bye_home_win_probability": 0.6668515852541659,
       "home_team": "DAL",
       "home_win_probability": 0.633079228880651,
-      "neutral_win_probability": 0.5942527200727472
+      "neutral_win_probability": 0.5942527200727471
     },
     {
       "away_team": "MIN",
-      "bye_home_win_probability": 0.5961141866112044,
+      "bye_home_win_probability": 0.5961141866112043,
       "home_team": "DAL",
       "home_win_probability": 0.5599034554500065,
       "neutral_win_probability": 0.5192142310320674
@@ -1890,7 +1890,7 @@
       "away_team": "NO",
       "bye_home_win_probability": 0.6612806638196849,
       "home_team": "DAL",
-      "home_win_probability": 0.627259231118015,
+      "home_win_probability": 0.6272592311180148,
       "neutral_win_probability": 0.5882174462750897
     },
     {
@@ -1904,7 +1904,7 @@
       "away_team": "NYJ",
       "bye_home_win_probability": 0.6025998198697907,
       "home_team": "DAL",
-      "home_win_probability": 0.5665477560627534,
+      "home_win_probability": 0.5665477560627533,
       "neutral_win_probability": 0.5259527290984858
     },
     {
@@ -1912,7 +1912,7 @@
       "bye_home_win_probability": 0.6242114208372287,
       "home_team": "DAL",
       "home_win_probability": 0.5887820310770423,
-      "neutral_win_probability": 0.5486102689940965
+      "neutral_win_probability": 0.5486102689940964
     },
     {
       "away_team": "PIT",
@@ -1933,13 +1933,13 @@
       "bye_home_win_probability": 0.44605418814626585,
       "home_team": "DAL",
       "home_win_probability": 0.40971196598428533,
-      "neutral_win_probability": 0.37074276267921735
+      "neutral_win_probability": 0.37074276267921724
     },
     {
       "away_team": "TB",
       "bye_home_win_probability": 0.6042616299167437,
       "home_team": "DAL",
-      "home_win_probability": 0.5682523100792314,
+      "home_win_probability": 0.5682523100792313,
       "neutral_win_probability": 0.5276838354273728
     },
     {
@@ -2059,7 +2059,7 @@
       "bye_home_win_probability": 0.5786087637463356,
       "home_team": "DEN",
       "home_win_probability": 0.5420343118894556,
-      "neutral_win_probability": 0.5011648943420625
+      "neutral_win_probability": 0.5011648943420626
     },
     {
       "away_team": "LA",
@@ -2163,7 +2163,7 @@
       "away_team": "TEN",
       "bye_home_win_probability": 0.6836914720996029,
       "home_team": "DEN",
-      "home_win_probability": 0.6507321180782158,
+      "home_win_probability": 0.6507321180782161,
       "neutral_win_probability": 0.6126306064471349
     },
     {
@@ -2378,9 +2378,9 @@
     },
     {
       "away_team": "TEN",
-      "bye_home_win_probability": 0.7546571378273723,
+      "bye_home_win_probability": 0.7546571378273724,
       "home_team": "DET",
-      "home_win_probability": 0.726130306238713,
+      "home_win_probability": 0.7261303062387131,
       "neutral_win_probability": 0.6923655000582476
     },
     {
@@ -2660,7 +2660,7 @@
       "away_team": "CLE",
       "bye_home_win_probability": 0.5655339391882807,
       "home_team": "HOU",
-      "home_win_probability": 0.5287489270990019,
+      "home_win_probability": 0.528748927099002,
       "neutral_win_probability": 0.487814221176782
     },
     {
@@ -2668,7 +2668,7 @@
       "bye_home_win_probability": 0.5156033237170293,
       "home_team": "HOU",
       "home_win_probability": 0.47848922927795773,
-      "neutral_win_probability": 0.43783046928152825
+      "neutral_win_probability": 0.4378304692815284
     },
     {
       "away_team": "DEN",
@@ -2773,7 +2773,7 @@
       "bye_home_win_probability": 0.5414888493708969,
       "home_team": "HOU",
       "home_win_probability": 0.5044518997036354,
-      "neutral_win_probability": 0.463547941314932
+      "neutral_win_probability": 0.46354794131493204
     },
     {
       "away_team": "PHI",
@@ -2786,7 +2786,7 @@
       "away_team": "PIT",
       "bye_home_win_probability": 0.6677912849123036,
       "home_team": "HOU",
-      "home_win_probability": 0.6340619143537436,
+      "home_win_probability": 0.6340619143537438,
       "neutral_win_probability": 0.595272913001522
     },
     {
@@ -2884,7 +2884,7 @@
       "away_team": "DAL",
       "bye_home_win_probability": 0.5321726458440509,
       "home_team": "IND",
-      "home_win_probability": 0.49508486807805185,
+      "home_win_probability": 0.49508486807805197,
       "neutral_win_probability": 0.4542442168205708
     },
     {
@@ -3018,7 +3018,7 @@
       "bye_home_win_probability": 0.4012731677082673,
       "home_team": "IND",
       "home_win_probability": 0.36616773407653624,
-      "neutral_win_probability": 0.3290315901980859
+      "neutral_win_probability": 0.32903159019808603
     },
     {
       "away_team": "TB",
@@ -3316,7 +3316,7 @@
     },
     {
       "away_team": "DAL",
-      "bye_home_win_probability": 0.5679294888176443,
+      "bye_home_win_probability": 0.5679294888176445,
       "home_team": "KC",
       "home_win_probability": 0.5311791621402818,
       "neutral_win_probability": 0.4902520422358951
@@ -3739,7 +3739,7 @@
       "bye_home_win_probability": 0.456169699896287,
       "home_team": "LAC",
       "home_win_probability": 0.4196276392128308,
-      "neutral_win_probability": 0.3803229701907971
+      "neutral_win_probability": 0.3803229701907972
     },
     {
       "away_team": "CLE",
@@ -3885,7 +3885,7 @@
       "away_team": "SF",
       "bye_home_win_probability": 0.42730953296089946,
       "home_team": "LAC",
-      "home_win_probability": 0.3914154043095602,
+      "home_win_probability": 0.3914154043095603,
       "neutral_win_probability": 0.3531453313429051
     },
     {
@@ -3967,9 +3967,9 @@
     },
     {
       "away_team": "DAL",
-      "bye_home_win_probability": 0.4523773529468152,
+      "bye_home_win_probability": 0.45237735294681536,
       "home_team": "LV",
-      "home_win_probability": 0.4159067520569762,
+      "home_win_probability": 0.41590675205697625,
       "neutral_win_probability": 0.3767243755714933
     },
     {
@@ -4135,7 +4135,7 @@
     },
     {
       "away_team": "ATL",
-      "bye_home_win_probability": 0.4975455855008283,
+      "bye_home_win_probability": 0.49754558550082806,
       "home_team": "MIA",
       "home_win_probability": 0.4604956271286393,
       "neutral_win_probability": 0.42013408497893967
@@ -4149,7 +4149,7 @@
     },
     {
       "away_team": "BUF",
-      "bye_home_win_probability": 0.4393891526330207,
+      "bye_home_win_probability": 0.43938915263302053,
       "home_team": "MIA",
       "home_win_probability": 0.4031947117878504,
       "neutral_win_probability": 0.36446265475821454
@@ -4165,7 +4165,7 @@
       "away_team": "CHI",
       "bye_home_win_probability": 0.5236423478258504,
       "home_team": "MIA",
-      "home_win_probability": 0.4865308028309448,
+      "home_win_probability": 0.4865308028309447,
       "neutral_win_probability": 0.44577280589768153
     },
     {
@@ -4186,7 +4186,7 @@
       "away_team": "DAL",
       "bye_home_win_probability": 0.4827146579542238,
       "home_team": "MIA",
-      "home_win_probability": 0.44578924927277913,
+      "home_win_probability": 0.4457892492727793,
       "neutral_win_probability": 0.4057472799272528
     },
     {
@@ -4226,7 +4226,7 @@
     },
     {
       "away_team": "JAX",
-      "bye_home_win_probability": 0.48228981737559723,
+      "bye_home_win_probability": 0.48228981737559706,
       "home_team": "MIA",
       "home_win_probability": 0.44536892682365237,
       "neutral_win_probability": 0.4053370991911828
@@ -4296,7 +4296,7 @@
     },
     {
       "away_team": "PHI",
-      "bye_home_win_probability": 0.5314305644627723,
+      "bye_home_win_probability": 0.5314305644627721,
       "home_team": "MIA",
       "home_win_probability": 0.49433985583796597,
       "neutral_win_probability": 0.45350546210907305
@@ -4404,7 +4404,7 @@
       "bye_home_win_probability": 0.5586069774554538,
       "home_team": "MIN",
       "home_win_probability": 0.5217314668880406,
-      "neutral_win_probability": 0.48078576896793257
+      "neutral_win_probability": 0.4807857689679327
     },
     {
       "away_team": "DEN",
@@ -4557,7 +4557,7 @@
       "away_team": "WAS",
       "bye_home_win_probability": 0.6050037303183518,
       "home_team": "MIN",
-      "home_win_probability": 0.5690137738678612,
+      "home_win_probability": 0.5690137738678613,
       "neutral_win_probability": 0.5284574761268085
     },
     {
@@ -4866,7 +4866,7 @@
       "bye_home_win_probability": 0.551263156488423,
       "home_team": "NO",
       "home_win_probability": 0.5143075625320289,
-      "neutral_win_probability": 0.47336783468689697
+      "neutral_win_probability": 0.4733678346868969
     },
     {
       "away_team": "IND",
@@ -5055,7 +5055,7 @@
       "bye_home_win_probability": 0.4648165360003117,
       "home_team": "NYG",
       "home_win_probability": 0.4281271064404204,
-      "neutral_win_probability": 0.3885593239006018
+      "neutral_win_probability": 0.3885593239006019
     },
     {
       "away_team": "DEN",
@@ -5269,7 +5269,7 @@
     },
     {
       "away_team": "DAL",
-      "bye_home_win_probability": 0.5519372203910141,
+      "bye_home_win_probability": 0.5519372203910142,
       "home_team": "NYJ",
       "home_win_probability": 0.5149882979728351,
       "neutral_win_probability": 0.4740472709015143
@@ -5486,7 +5486,7 @@
     },
     {
       "away_team": "DAL",
-      "bye_home_win_probability": 0.5293033973583354,
+      "bye_home_win_probability": 0.5293033973583355,
       "home_team": "PHI",
       "home_win_probability": 0.4922051998701986,
       "neutral_win_probability": 0.45138973100590357
@@ -5706,7 +5706,7 @@
       "bye_home_win_probability": 0.4198538378792445,
       "home_team": "PIT",
       "home_win_probability": 0.384165875219305,
-      "neutral_win_probability": 0.3462013972496853
+      "neutral_win_probability": 0.34620139724968535
     },
     {
       "away_team": "DEN",
@@ -5731,7 +5731,7 @@
     },
     {
       "away_team": "HOU",
-      "bye_home_win_probability": 0.4816577975498058,
+      "bye_home_win_probability": 0.48165779754980576,
       "home_team": "PIT",
       "home_win_probability": 0.44474372616485086,
       "neutral_win_probability": 0.40472708699847815
@@ -6137,7 +6137,7 @@
     },
     {
       "away_team": "DAL",
-      "bye_home_win_probability": 0.698767762486536,
+      "bye_home_win_probability": 0.6987677624865362,
       "home_team": "SF",
       "home_win_probability": 0.6666133200903382,
       "neutral_win_probability": 0.6292572373207828
@@ -6172,9 +6172,9 @@
     },
     {
       "away_team": "IND",
-      "bye_home_win_probability": 0.7359402519816505,
+      "bye_home_win_probability": 0.7359402519816503,
       "home_team": "SF",
-      "home_win_probability": 0.706084736400338,
+      "home_win_probability": 0.7060847364003379,
       "neutral_win_probability": 0.670968409801914
     },
     {
@@ -6588,7 +6588,7 @@
       "bye_home_win_probability": 0.3778235710428129,
       "home_team": "TEN",
       "home_win_probability": 0.3435923359171513,
-      "neutral_win_probability": 0.30763449994175246
+      "neutral_win_probability": 0.30763449994175235
     },
     {
       "away_team": "GB",
@@ -6613,9 +6613,9 @@
     },
     {
       "away_team": "JAX",
-      "bye_home_win_probability": 0.45462101621288475,
+      "bye_home_win_probability": 0.45462101621288464,
       "home_team": "TEN",
-      "home_win_probability": 0.4181076355526164,
+      "home_win_probability": 0.41810763555261626,
       "neutral_win_probability": 0.3788524017010523
     },
     {
@@ -6641,7 +6641,7 @@
     },
     {
       "away_team": "LV",
-      "bye_home_win_probability": 0.580094093255007,
+      "bye_home_win_probability": 0.5800940932550069,
       "home_team": "TEN",
       "home_win_probability": 0.543546858607195,
       "neutral_win_probability": 0.5026885782949074
@@ -6949,7 +6949,7 @@
     }
   ],
   "provenance": {
-    "available_at_cutoff": "2026-12-17T17:12:23+00:00",
+    "available_at_cutoff": "2026-12-18T16:45:31+00:00",
     "current_season_updates": true,
     "feature_history_seasons": [
       2018,
@@ -9267,11 +9267,11 @@
     },
     {
       "away_team": "SF",
-      "completed": false,
+      "completed": true,
       "game_id": "2026_15_SF_LAC",
       "gameday": "2026-12-17",
       "home_team": "LAC",
-      "home_win_probability": 0.3914154043095602,
+      "home_win_probability": 0.0,
       "probability_away_qb_id": "00-0037834",
       "probability_home_qb_id": "00-0036355",
       "week": 15
@@ -9304,7 +9304,7 @@
       "game_id": "2026_15_ATL_WAS",
       "gameday": "2026-12-20",
       "home_team": "WAS",
-      "home_win_probability": 0.6037538375137246,
+      "home_win_probability": 0.6037538375137245,
       "probability_away_qb_id": "00-0027973",
       "probability_home_qb_id": "00-0039910",
       "week": 15
@@ -9447,9 +9447,9 @@
       "game_id": "2026_16_HOU_PHI",
       "gameday": "2026-12-24",
       "home_team": "PHI",
-      "home_win_probability": 0.5597157431260685,
+      "home_win_probability": 0.4652734928576284,
       "probability_away_qb_id": "00-0039163",
-      "probability_home_qb_id": "00-0036389",
+      "probability_home_qb_id": "00-0039398",
       "week": 16
     },
     {
@@ -9491,9 +9491,9 @@
       "game_id": "2026_16_CIN_IND",
       "gameday": "2026-12-26",
       "home_team": "IND",
-      "home_win_probability": 0.39373753374739484,
+      "home_win_probability": 0.3663276386029756,
       "probability_away_qb_id": "00-0036442",
-      "probability_home_qb_id": "00-0035710",
+      "probability_home_qb_id": "00-0039164",
       "week": 16
     },
     {
@@ -9502,9 +9502,9 @@
       "game_id": "2026_16_WAS_MIN",
       "gameday": "2026-12-26",
       "home_team": "MIN",
-      "home_win_probability": 0.5690137738678612,
+      "home_win_probability": 0.5258074034286233,
       "probability_away_qb_id": "00-0039910",
-      "probability_home_qb_id": "00-0035228",
+      "probability_home_qb_id": "00-0029604",
       "week": 16
     },
     {
@@ -9513,9 +9513,9 @@
       "game_id": "2026_16_ARI_NO",
       "gameday": "2026-12-27",
       "home_team": "NO",
-      "home_win_probability": 0.5207258214198889,
-      "probability_away_qb_id": "00-0033119",
-      "probability_home_qb_id": "00-0040743",
+      "home_win_probability": 0.4409644928461622,
+      "probability_away_qb_id": "00-0039577",
+      "probability_home_qb_id": "00-0039376",
       "week": 16
     },
     {
@@ -9524,9 +9524,9 @@
       "game_id": "2026_16_CAR_PIT",
       "gameday": "2026-12-27",
       "home_team": "PIT",
-      "home_win_probability": 0.3742501635166634,
+      "home_win_probability": 0.4596943058907235,
       "probability_away_qb_id": "00-0039150",
-      "probability_home_qb_id": "00-0023459",
+      "probability_home_qb_id": "00-0034771",
       "week": 16
     },
     {
@@ -9535,9 +9535,9 @@
       "game_id": "2026_16_CLE_BAL",
       "gameday": "2026-12-27",
       "home_team": "BAL",
-      "home_win_probability": 0.6320927364246476,
-      "probability_away_qb_id": "00-0033537",
-      "probability_home_qb_id": "00-0034796",
+      "home_win_probability": 0.5673127934429838,
+      "probability_away_qb_id": "00-0040668",
+      "probability_home_qb_id": "00-0033119",
       "week": 16
     },
     {
@@ -9546,9 +9546,9 @@
       "game_id": "2026_16_LAC_MIA",
       "gameday": "2026-12-27",
       "home_team": "MIA",
-      "home_win_probability": 0.44889309248616516,
+      "home_win_probability": 0.3368261544863169,
       "probability_away_qb_id": "00-0036355",
-      "probability_home_qb_id": "00-0038128",
+      "probability_home_qb_id": "00-0040014",
       "week": 16
     },
     {
@@ -9557,8 +9557,8 @@
       "game_id": "2026_16_NE_NYJ",
       "gameday": "2026-12-27",
       "home_team": "NYJ",
-      "home_win_probability": 0.44033891334973,
-      "probability_away_qb_id": "00-0039851",
+      "home_win_probability": 0.6202874270939007,
+      "probability_away_qb_id": "00-0038476",
       "probability_home_qb_id": "00-0030565",
       "week": 16
     },
@@ -9568,9 +9568,9 @@
       "game_id": "2026_16_TB_ATL",
       "gameday": "2026-12-27",
       "home_team": "ATL",
-      "home_win_probability": 0.5536360735373635,
+      "home_win_probability": 0.45676346737305656,
       "probability_away_qb_id": "00-0034855",
-      "probability_home_qb_id": "00-0036212",
+      "probability_home_qb_id": "00-0027973",
       "week": 16
     },
     {
@@ -9579,9 +9579,9 @@
       "game_id": "2026_16_TEN_LV",
       "gameday": "2026-12-27",
       "home_team": "LV",
-      "home_win_probability": 0.5382056411208406,
+      "home_win_probability": 0.472682705240775,
       "probability_away_qb_id": "00-0040676",
-      "probability_home_qb_id": "00-0029604",
+      "probability_home_qb_id": "00-0041562",
       "week": 16
     },
     {
@@ -9612,8 +9612,8 @@
       "game_id": "2026_16_NYG_DET",
       "gameday": "2026-12-28",
       "home_team": "DET",
-      "home_win_probability": 0.7182360357454476,
-      "probability_away_qb_id": "00-0040691",
+      "home_win_probability": 0.786893249001041,
+      "probability_away_qb_id": "00-0039923",
       "probability_home_qb_id": "00-0033106",
       "week": 16
     },
@@ -9799,7 +9799,7 @@
       "game_id": "2026_18_ATL_CAR",
       "gameday": "2027-01-10",
       "home_team": "CAR",
-      "home_win_probability": 0.5659508931603294,
+      "home_win_probability": 0.5659508931603293,
       "probability_away_qb_id": "00-0036212",
       "probability_home_qb_id": "00-0039150",
       "week": 18

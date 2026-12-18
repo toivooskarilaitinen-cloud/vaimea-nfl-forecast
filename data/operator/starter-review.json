@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-17T17:16:11.615918+00:00",
-  "draft_sha256": "a40b7185fec4a19d4b92155c2264f028ee42ade6417e1fd278bfc0caaa518133",
+  "cutoff": "2026-12-18T16:50:20.902651+00:00",
+  "draft_sha256": "12cf0b6f130e1b36db30223e045359c908e5947af5202dfc00858f152ecca79b",
   "games": {
     "2026_15_ATL_WAS": {
       "approved": false,
@@ -149,16 +149,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0039398",
       "home_qb_name": "Joe Milton III",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_15_SF_LAC": {
-      "approved": false,
-      "away_qb_id": "00-0037834",
-      "away_qb_name": "Brock Purdy",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0036355",
-      "home_qb_name": "Justin Herbert",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     }

@@ -1,34 +1,15 @@
 {
-  "cutoff": "2026-12-17T17:16:11.615918+00:00",
-  "data_fetched_at": "2026-12-17T17:12:22.215638+00:00",
+  "cutoff": "2026-12-18T16:50:20.902651+00:00",
+  "data_fetched_at": "2026-12-18T16:45:30.139520+00:00",
   "data_quality": {
-    "games": 2435,
+    "games": 2436,
     "mature_results_missing": 0,
-    "pbp_rows": 425586,
+    "pbp_rows": 425772,
     "qb_coverage": 1.0,
     "source_week": 22,
     "teams": 32
   },
   "forecasts": [
-    {
-      "away_qb_id": "00-0037834",
-      "away_qb_name": "Brock Purdy",
-      "away_team": "SF",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-17T23:45:00+00:00",
-      "game_id": "2026_15_SF_LAC",
-      "gameday": "2026-12-17",
-      "home_qb_id": "00-0036355",
-      "home_qb_name": "Justin Herbert",
-      "home_team": "LAC",
-      "home_win_probability": 0.3914154043095602,
-      "kickoff": "2026-12-18T01:15:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0037834",
-      "probability_home_qb_id": "00-0036355",
-      "week": 15
-    },
     {
       "away_qb_id": "00-0034869",
       "away_qb_name": "Sam Darnold",
@@ -79,7 +60,7 @@
       "home_qb_id": "00-0039910",
       "home_qb_name": "Jayden Daniels",
       "home_team": "WAS",
-      "home_win_probability": 0.6037538375137246,
+      "home_win_probability": 0.6037538375137245,
       "kickoff": "2026-12-20T18:00:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0027973",
@@ -316,9 +297,9 @@
     }
   ],
   "input_hashes": {
-    "schedule_rows": "e271f8e90ec7281bd39524c3571b02276380f07a062a29cb06f1a953f1b7ff2b",
+    "schedule_rows": "e390a0aded101c6ce54d0dd245c37ad4aa0f2ebc22e5e7a98c7673f8314a95c7",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "93f35fc6de341eadd0495c35070c017e3a4003e6ed44bf5b1578cfffdb710f5b"
+    "season_forecast_input": "d9fd832a63e94d7e582c34f7d7707dc102e0e41a33c577bb1c42967e203420d7"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",
