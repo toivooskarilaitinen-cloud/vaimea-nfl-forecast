@@ -8,7 +8,7 @@
       "game_id": "2026_15_SEA_PHI",
       "home_qb_name": "Joe Milton III",
       "home_team": "PHI",
-      "home_win_probability": 0.31608870452539617,
+      "home_win_probability": 0.3248565135789831,
       "qb_probability_match": true
     },
     {
@@ -18,7 +18,7 @@
       "game_id": "2026_15_CHI_BUF",
       "home_qb_name": "Josh Allen",
       "home_team": "BUF",
-      "home_win_probability": 0.6229660853971537,
+      "home_win_probability": 0.6233274335994831,
       "qb_probability_match": true
     },
     {
@@ -28,7 +28,7 @@
       "game_id": "2026_15_ATL_WAS",
       "home_qb_name": "Jayden Daniels",
       "home_team": "WAS",
-      "home_win_probability": 0.6037538375137245,
+      "home_win_probability": 0.6020672046646597,
       "qb_probability_match": true
     },
     {
@@ -38,7 +38,7 @@
       "game_id": "2026_15_BAL_PIT",
       "home_qb_name": "Mason Rudolph",
       "home_team": "PIT",
-      "home_win_probability": 0.5282293188615218,
+      "home_win_probability": 0.5335714118578584,
       "qb_probability_match": true
     },
     {
@@ -48,7 +48,7 @@
       "game_id": "2026_15_CIN_CAR",
       "home_qb_name": "Bryce Young",
       "home_team": "CAR",
-      "home_win_probability": 0.4486890511813912,
+      "home_win_probability": 0.4445284407156795,
       "qb_probability_match": true
     },
     {
@@ -58,7 +58,7 @@
       "game_id": "2026_15_CLE_NYG",
       "home_qb_name": "J.J. McCarthy",
       "home_team": "NYG",
-      "home_win_probability": 0.4257186436559775,
+      "home_win_probability": 0.43105609899429725,
       "qb_probability_match": true
     },
     {
@@ -68,7 +68,7 @@
       "game_id": "2026_15_IND_TEN",
       "home_qb_name": "Cam Ward",
       "home_team": "TEN",
-      "home_win_probability": 0.4927672340418353,
+      "home_win_probability": 0.4970689049706345,
       "qb_probability_match": true
     },
     {
@@ -78,7 +78,7 @@
       "game_id": "2026_15_JAX_HOU",
       "home_qb_name": "C.J. Stroud",
       "home_team": "HOU",
-      "home_win_probability": 0.48336136320354395,
+      "home_win_probability": 0.4855841775714507,
       "qb_probability_match": true
     },
     {
@@ -88,7 +88,7 @@
       "game_id": "2026_15_MIA_GB",
       "home_qb_name": "Jordan Love",
       "home_team": "GB",
-      "home_win_probability": 0.7722972007617925,
+      "home_win_probability": 0.769713955982268,
       "qb_probability_match": true
     },
     {
@@ -98,7 +98,7 @@
       "game_id": "2026_15_NO_TB",
       "home_qb_name": "Baker Mayfield",
       "home_team": "TB",
-      "home_win_probability": 0.6491752211051864,
+      "home_win_probability": 0.6466488874315217,
       "qb_probability_match": true
     },
     {
@@ -108,7 +108,7 @@
       "game_id": "2026_15_NYJ_ARI",
       "home_qb_name": "Kedon Slovis",
       "home_team": "ARI",
-      "home_win_probability": 0.5634177589856636,
+      "home_win_probability": 0.5633623944793222,
       "qb_probability_match": true
     },
     {
@@ -118,7 +118,7 @@
       "game_id": "2026_15_DAL_LA",
       "home_qb_name": "Matthew Stafford",
       "home_team": "LA",
-      "home_win_probability": 0.4803601031302403,
+      "home_win_probability": 0.4746304321530772,
       "qb_probability_match": true
     },
     {
@@ -128,7 +128,7 @@
       "game_id": "2026_15_DEN_LV",
       "home_qb_name": "Fernando Mendoza",
       "home_team": "LV",
-      "home_win_probability": 0.3617535058487707,
+      "home_win_probability": 0.3600753843473414,
       "qb_probability_match": true
     },
     {
@@ -138,7 +138,7 @@
       "game_id": "2026_15_DET_MIN",
       "home_qb_name": "Kirk Cousins",
       "home_team": "MIN",
-      "home_win_probability": 0.41523831133959294,
+      "home_win_probability": 0.41626637690537577,
       "qb_probability_match": true
     },
     {
@@ -148,11 +148,11 @@
       "game_id": "2026_15_NE_KC",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.6155734996824522,
+      "home_win_probability": 0.6171606376212765,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-18T16:50:20.902651+00:00",
+  "generated_at": "2026-12-19T15:58:21.557119+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 15,
