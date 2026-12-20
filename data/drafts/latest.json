@@ -1,53 +1,15 @@
 {
-  "cutoff": "2026-12-19T15:58:21.557119+00:00",
-  "data_fetched_at": "2026-12-19T15:53:08.915066+00:00",
+  "cutoff": "2026-12-20T16:10:24.161154+00:00",
+  "data_fetched_at": "2026-12-20T16:06:50.982653+00:00",
   "data_quality": {
-    "games": 2436,
+    "games": 2438,
     "mature_results_missing": 0,
-    "pbp_rows": 425772,
+    "pbp_rows": 426110,
     "qb_coverage": 1.0,
     "source_week": 22,
     "teams": 32
   },
   "forecasts": [
-    {
-      "away_qb_id": "00-0034869",
-      "away_qb_name": "Sam Darnold",
-      "away_team": "SEA",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-19T20:30:00+00:00",
-      "game_id": "2026_15_SEA_PHI",
-      "gameday": "2026-12-19",
-      "home_qb_id": "00-0039398",
-      "home_qb_name": "Joe Milton III",
-      "home_team": "PHI",
-      "home_win_probability": 0.3248565135789831,
-      "kickoff": "2026-12-19T22:00:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0034869",
-      "probability_home_qb_id": "00-0039398",
-      "week": 15
-    },
-    {
-      "away_qb_id": "00-0039918",
-      "away_qb_name": "Caleb Williams",
-      "away_team": "CHI",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-19T23:50:00+00:00",
-      "game_id": "2026_15_CHI_BUF",
-      "gameday": "2026-12-19",
-      "home_qb_id": "00-0034857",
-      "home_qb_name": "Josh Allen",
-      "home_team": "BUF",
-      "home_win_probability": 0.6233274335994831,
-      "kickoff": "2026-12-20T01:20:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0039918",
-      "probability_home_qb_id": "00-0034857",
-      "week": 15
-    },
     {
       "away_qb_id": "00-0027973",
       "away_qb_name": "Andy Dalton",
@@ -288,7 +250,7 @@
       "home_qb_id": "00-0033873",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.6171606376212765,
+      "home_win_probability": 0.6171606376212764,
       "kickoff": "2026-12-22T01:15:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0038476",
@@ -299,7 +261,7 @@
   "input_hashes": {
     "schedule_rows": "e390a0aded101c6ce54d0dd245c37ad4aa0f2ebc22e5e7a98c7673f8314a95c7",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "3b9456348c4091cb7bd6c206a29827ecca14ee0b36618b4bce5e1cb4802d5f52"
+    "season_forecast_input": "6001ab630f27710264bfba13dbfe624b402c267f4c860d2df3bfc51420d96f57"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",

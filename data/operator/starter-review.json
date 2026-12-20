@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-19T15:58:21.557119+00:00",
-  "draft_sha256": "cdada8e81d66c5a5f47d3197bf0cf16be9bfcbab14c524bad31b10233b03e1d3",
+  "cutoff": "2026-12-20T16:10:24.161154+00:00",
+  "draft_sha256": "1c89dc1badedf5525c1c528405d88e1e0dedaf27f78475cb492d4301f85676ac",
   "games": {
     "2026_15_ATL_WAS": {
       "approved": false,
@@ -19,16 +19,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0034771",
       "home_qb_name": "Mason Rudolph",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_15_CHI_BUF": {
-      "approved": false,
-      "away_qb_id": "00-0039918",
-      "away_qb_name": "Caleb Williams",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0034857",
-      "home_qb_name": "Josh Allen",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
@@ -139,16 +129,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0039577",
       "home_qb_name": "Kedon Slovis",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_15_SEA_PHI": {
-      "approved": false,
-      "away_qb_id": "00-0034869",
-      "away_qb_name": "Sam Darnold",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0039398",
-      "home_qb_name": "Joe Milton III",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     }

@@ -1,26 +1,6 @@
 {
-  "approval_deadline": "2026-12-19T20:30:00+00:00",
+  "approval_deadline": "2026-12-20T16:30:00+00:00",
   "games": [
-    {
-      "away_qb_name": "Sam Darnold",
-      "away_team": "SEA",
-      "final_lock_at": "2026-12-19T20:30:00+00:00",
-      "game_id": "2026_15_SEA_PHI",
-      "home_qb_name": "Joe Milton III",
-      "home_team": "PHI",
-      "home_win_probability": 0.3248565135789831,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Caleb Williams",
-      "away_team": "CHI",
-      "final_lock_at": "2026-12-19T23:50:00+00:00",
-      "game_id": "2026_15_CHI_BUF",
-      "home_qb_name": "Josh Allen",
-      "home_team": "BUF",
-      "home_win_probability": 0.6233274335994831,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "Andy Dalton",
       "away_team": "ATL",
@@ -148,11 +128,11 @@
       "game_id": "2026_15_NE_KC",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.6171606376212765,
+      "home_win_probability": 0.6171606376212764,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-19T15:58:21.557119+00:00",
+  "generated_at": "2026-12-20T16:10:24.161154+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 15,
