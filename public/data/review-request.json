@@ -1,126 +1,6 @@
 {
-  "approval_deadline": "2026-12-20T16:30:00+00:00",
+  "approval_deadline": "2026-12-21T23:45:00+00:00",
   "games": [
-    {
-      "away_qb_name": "Andy Dalton",
-      "away_team": "ATL",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_ATL_WAS",
-      "home_qb_name": "Jayden Daniels",
-      "home_team": "WAS",
-      "home_win_probability": 0.6020672046646597,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jacoby Brissett",
-      "away_team": "BAL",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_BAL_PIT",
-      "home_qb_name": "Mason Rudolph",
-      "home_team": "PIT",
-      "home_win_probability": 0.5335714118578584,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Joe Burrow",
-      "away_team": "CIN",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_CIN_CAR",
-      "home_qb_name": "Bryce Young",
-      "home_team": "CAR",
-      "home_win_probability": 0.4445284407156795,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Shedeur Sanders",
-      "away_team": "CLE",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_CLE_NYG",
-      "home_qb_name": "J.J. McCarthy",
-      "home_team": "NYG",
-      "home_win_probability": 0.43105609899429725,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Anthony Richardson",
-      "away_team": "IND",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_IND_TEN",
-      "home_qb_name": "Cam Ward",
-      "home_team": "TEN",
-      "home_win_probability": 0.4970689049706345,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Trevor Lawrence",
-      "away_team": "JAX",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_JAX_HOU",
-      "home_qb_name": "C.J. Stroud",
-      "home_team": "HOU",
-      "home_win_probability": 0.4855841775714507,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Kyle McCord",
-      "away_team": "MIA",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_MIA_GB",
-      "home_qb_name": "Jordan Love",
-      "home_team": "GB",
-      "home_win_probability": 0.769713955982268,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Spencer Rattler",
-      "away_team": "NO",
-      "final_lock_at": "2026-12-20T16:30:00+00:00",
-      "game_id": "2026_15_NO_TB",
-      "home_qb_name": "Baker Mayfield",
-      "home_team": "TB",
-      "home_win_probability": 0.6466488874315217,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Geno Smith",
-      "away_team": "NYJ",
-      "final_lock_at": "2026-12-20T19:35:00+00:00",
-      "game_id": "2026_15_NYJ_ARI",
-      "home_qb_name": "Kedon Slovis",
-      "home_team": "ARI",
-      "home_win_probability": 0.5633623944793222,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Dak Prescott",
-      "away_team": "DAL",
-      "final_lock_at": "2026-12-20T19:55:00+00:00",
-      "game_id": "2026_15_DAL_LA",
-      "home_qb_name": "Matthew Stafford",
-      "home_team": "LA",
-      "home_win_probability": 0.4746304321530772,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Bo Nix",
-      "away_team": "DEN",
-      "final_lock_at": "2026-12-20T19:55:00+00:00",
-      "game_id": "2026_15_DEN_LV",
-      "home_qb_name": "Fernando Mendoza",
-      "home_team": "LV",
-      "home_win_probability": 0.3600753843473414,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jared Goff",
-      "away_team": "DET",
-      "final_lock_at": "2026-12-20T23:50:00+00:00",
-      "game_id": "2026_15_DET_MIN",
-      "home_qb_name": "Kirk Cousins",
-      "home_team": "MIN",
-      "home_win_probability": 0.41626637690537577,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "Tommy DeVito",
       "away_team": "NE",
@@ -128,11 +8,11 @@
       "game_id": "2026_15_NE_KC",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.6171606376212764,
+      "home_win_probability": 0.6173236530876292,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-20T16:10:24.161154+00:00",
+  "generated_at": "2026-12-21T20:16:39.206397+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 15,

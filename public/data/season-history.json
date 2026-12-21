@@ -6,12 +6,12 @@
     "playoff_probability": true,
     "super_bowl_probability": true
   },
-  "generated_at": "2026-12-20T16:10:23.662280+00:00",
+  "generated_at": "2026-12-21T20:16:38.563957+00:00",
   "kind": "season_probability_history",
   "latest": {
-    "archived_at": "2026-12-20T16:10:23.662280+00:00",
-    "as_of": "2026-12-20T16:06:51+00:00",
-    "forecast_fingerprint": "a7914c3f6805699007cc1d0834232d14320041a7e62f5ec7fae622ee383a44eb",
+    "archived_at": "2026-12-21T20:16:38.563957+00:00",
+    "as_of": "2026-12-21T20:12:45+00:00",
+    "forecast_fingerprint": "7d58d54c6d5b0bce127f50c61f16efaab1abfd24cf5b1c263a334094e4765165",
     "kind": "season_probability_snapshot",
     "model_version": "0.1.1",
     "random_seed": 20260826,
@@ -21,257 +21,257 @@
       {
         "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 6.0497,
+        "expected_wins": 5.48744,
         "playoff_probability": 0.0,
         "super_bowl_probability": 0.0,
         "team": "ARI"
       },
       {
-        "conference_probability": 0.00064,
-        "division_probability": 0.0057,
-        "expected_wins": 4.909,
-        "playoff_probability": 0.0057,
-        "super_bowl_probability": 0.0003,
+        "conference_probability": 0.0,
+        "division_probability": 0.0,
+        "expected_wins": 5.52806,
+        "playoff_probability": 0.0,
+        "super_bowl_probability": 0.0,
         "team": "ATL"
       },
       {
-        "conference_probability": 0.00028,
+        "conference_probability": 0.00063,
         "division_probability": 0.0,
-        "expected_wins": 6.14839,
-        "playoff_probability": 0.00302,
-        "super_bowl_probability": 8e-05,
+        "expected_wins": 6.13669,
+        "playoff_probability": 0.00765,
+        "super_bowl_probability": 0.00021,
         "team": "BAL"
       },
       {
-        "conference_probability": 0.29528,
+        "conference_probability": 0.32482,
         "division_probability": 1.0,
-        "expected_wins": 13.73028,
+        "expected_wins": 13.80884,
         "playoff_probability": 1.0,
-        "super_bowl_probability": 0.13521,
+        "super_bowl_probability": 0.16132,
         "team": "BUF"
       },
       {
-        "conference_probability": 0.08636,
-        "division_probability": 0.87308,
-        "expected_wins": 8.99238,
-        "playoff_probability": 0.8735,
-        "super_bowl_probability": 0.04124,
+        "conference_probability": 0.09429,
+        "division_probability": 0.98219,
+        "expected_wins": 9.50347,
+        "playoff_probability": 0.98219,
+        "super_bowl_probability": 0.04326,
         "team": "CAR"
       },
       {
-        "conference_probability": 0.05713,
-        "division_probability": 0.2323,
-        "expected_wins": 12.32556,
-        "playoff_probability": 0.96971,
-        "super_bowl_probability": 0.02485,
+        "conference_probability": 0.06042,
+        "division_probability": 0.23066,
+        "expected_wins": 12.35006,
+        "playoff_probability": 0.95857,
+        "super_bowl_probability": 0.02621,
         "team": "CHI"
       },
       {
-        "conference_probability": 0.21391,
-        "division_probability": 0.74593,
-        "expected_wins": 11.50855,
-        "playoff_probability": 0.97591,
-        "super_bowl_probability": 0.11032,
+        "conference_probability": 0.18539,
+        "division_probability": 0.72221,
+        "expected_wins": 10.95439,
+        "playoff_probability": 0.95887,
+        "super_bowl_probability": 0.09639,
         "team": "CIN"
       },
       {
-        "conference_probability": 0.04403,
-        "division_probability": 0.18098,
-        "expected_wins": 9.82548,
-        "playoff_probability": 0.73981,
-        "super_bowl_probability": 0.01597,
+        "conference_probability": 0.03392,
+        "division_probability": 0.15692,
+        "expected_wins": 9.25905,
+        "playoff_probability": 0.61301,
+        "super_bowl_probability": 0.0123,
         "team": "CLE"
       },
       {
-        "conference_probability": 0.01017,
-        "division_probability": 0.11914,
-        "expected_wins": 7.23224,
-        "playoff_probability": 0.11948,
-        "super_bowl_probability": 0.00466,
+        "conference_probability": 0.00341,
+        "division_probability": 0.0377,
+        "expected_wins": 6.71232,
+        "playoff_probability": 0.0377,
+        "super_bowl_probability": 0.00153,
         "team": "DAL"
       },
       {
-        "conference_probability": 0.1339,
-        "division_probability": 0.64616,
-        "expected_wins": 12.11313,
-        "playoff_probability": 0.99545,
-        "super_bowl_probability": 0.05461,
+        "conference_probability": 0.13894,
+        "division_probability": 0.75032,
+        "expected_wins": 12.4364,
+        "playoff_probability": 1.0,
+        "super_bowl_probability": 0.05558,
         "team": "DEN"
       },
       {
-        "conference_probability": 0.14208,
-        "division_probability": 0.41329,
-        "expected_wins": 12.42585,
-        "playoff_probability": 0.96545,
-        "super_bowl_probability": 0.07745,
+        "conference_probability": 0.15475,
+        "division_probability": 0.60811,
+        "expected_wins": 12.80677,
+        "playoff_probability": 0.98849,
+        "super_bowl_probability": 0.08141,
         "team": "DET"
       },
       {
-        "conference_probability": 0.0122,
+        "conference_probability": 0.01164,
         "division_probability": 0.0,
-        "expected_wins": 9.46359,
-        "playoff_probability": 0.14369,
-        "super_bowl_probability": 0.00647,
+        "expected_wins": 9.70403,
+        "playoff_probability": 0.1374,
+        "super_bowl_probability": 0.00616,
         "team": "GB"
       },
       {
-        "conference_probability": 0.00177,
-        "division_probability": 0.00621,
-        "expected_wins": 6.97181,
-        "playoff_probability": 0.02951,
-        "super_bowl_probability": 0.00056,
+        "conference_probability": 0.00017,
+        "division_probability": 0.0,
+        "expected_wins": 6.48493,
+        "playoff_probability": 0.00305,
+        "super_bowl_probability": 4e-05,
         "team": "HOU"
       },
       {
-        "conference_probability": 6e-05,
+        "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 5.82611,
-        "playoff_probability": 0.0005,
-        "super_bowl_probability": 2e-05,
+        "expected_wins": 5.31517,
+        "playoff_probability": 0.0,
+        "super_bowl_probability": 0.0,
         "team": "IND"
       },
       {
-        "conference_probability": 0.11899,
-        "division_probability": 0.99379,
-        "expected_wins": 11.05893,
-        "playoff_probability": 0.99551,
-        "super_bowl_probability": 0.04855,
+        "conference_probability": 0.11989,
+        "division_probability": 1.0,
+        "expected_wins": 11.53791,
+        "playoff_probability": 1.0,
+        "super_bowl_probability": 0.04897,
         "team": "JAX"
       },
       {
-        "conference_probability": 0.09371,
-        "division_probability": 0.35384,
-        "expected_wins": 11.16252,
-        "playoff_probability": 0.9723,
-        "super_bowl_probability": 0.03796,
+        "conference_probability": 0.08737,
+        "division_probability": 0.24968,
+        "expected_wins": 11.16848,
+        "playoff_probability": 0.98084,
+        "super_bowl_probability": 0.03569,
         "team": "KC"
       },
       {
-        "conference_probability": 0.00522,
+        "conference_probability": 0.00694,
         "division_probability": 0.0,
-        "expected_wins": 8.70636,
-        "playoff_probability": 0.10242,
-        "super_bowl_probability": 0.00234,
+        "expected_wins": 9.22288,
+        "playoff_probability": 0.12766,
+        "super_bowl_probability": 0.00311,
         "team": "LA"
       },
       {
         "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 3.47428,
+        "expected_wins": 3.46336,
         "playoff_probability": 0.0,
         "super_bowl_probability": 0.0,
         "team": "LAC"
       },
       {
-        "conference_probability": 0.00024,
+        "conference_probability": 1e-05,
         "division_probability": 0.0,
-        "expected_wins": 6.5707,
-        "playoff_probability": 0.00772,
-        "super_bowl_probability": 7e-05,
+        "expected_wins": 6.23207,
+        "playoff_probability": 0.00019,
+        "super_bowl_probability": 1e-05,
         "team": "LV"
       },
       {
         "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 2.3208,
+        "expected_wins": 2.08531,
         "playoff_probability": 0.0,
         "super_bowl_probability": 0.0,
         "team": "MIA"
       },
       {
-        "conference_probability": 0.0723,
-        "division_probability": 0.35441,
-        "expected_wins": 11.97068,
-        "playoff_probability": 0.99107,
-        "super_bowl_probability": 0.03247,
+        "conference_probability": 0.06509,
+        "division_probability": 0.16123,
+        "expected_wins": 11.54911,
+        "playoff_probability": 0.98195,
+        "super_bowl_probability": 0.02838,
         "team": "MIN"
       },
       {
-        "conference_probability": 0.08147,
+        "conference_probability": 0.09063,
         "division_probability": 0.0,
-        "expected_wins": 9.07617,
-        "playoff_probability": 0.62052,
-        "super_bowl_probability": 0.03999,
+        "expected_wins": 9.07351,
+        "playoff_probability": 0.70603,
+        "super_bowl_probability": 0.04421,
         "team": "NE"
       },
       {
         "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 4.66303,
+        "expected_wins": 5.3152,
         "playoff_probability": 0.0,
         "super_bowl_probability": 0.0,
         "team": "NO"
       },
       {
-        "conference_probability": 0.0173,
-        "division_probability": 0.40519,
-        "expected_wins": 8.79628,
-        "playoff_probability": 0.41124,
-        "super_bowl_probability": 0.00637,
+        "conference_probability": 0.03149,
+        "division_probability": 0.68799,
+        "expected_wins": 9.41867,
+        "playoff_probability": 0.6914,
+        "super_bowl_probability": 0.0118,
         "team": "NYG"
       },
       {
-        "conference_probability": 3e-05,
+        "conference_probability": 0.0002,
         "division_probability": 0.0,
-        "expected_wins": 5.98015,
-        "playoff_probability": 0.00063,
-        "super_bowl_probability": 0.0,
+        "expected_wins": 6.51703,
+        "playoff_probability": 0.00289,
+        "super_bowl_probability": 8e-05,
         "team": "NYJ"
       },
       {
         "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 5.28629,
+        "expected_wins": 5.25372,
         "playoff_probability": 0.0,
         "super_bowl_probability": 0.0,
         "team": "PHI"
       },
       {
-        "conference_probability": 0.01633,
-        "division_probability": 0.07309,
-        "expected_wins": 9.70181,
-        "playoff_probability": 0.65912,
-        "super_bowl_probability": 0.00468,
+        "conference_probability": 0.01803,
+        "division_probability": 0.12087,
+        "expected_wins": 9.7428,
+        "playoff_probability": 0.72747,
+        "super_bowl_probability": 0.00534,
         "team": "PIT"
       },
       {
-        "conference_probability": 0.09307,
+        "conference_probability": 0.10051,
         "division_probability": 0.0,
-        "expected_wins": 10.7818,
-        "playoff_probability": 0.8143,
-        "super_bowl_probability": 0.05154,
+        "expected_wins": 10.81739,
+        "playoff_probability": 0.80158,
+        "super_bowl_probability": 0.05627,
         "team": "SEA"
       },
       {
-        "conference_probability": 0.46366,
+        "conference_probability": 0.45281,
         "division_probability": 1.0,
-        "expected_wins": 15.02148,
+        "expected_wins": 15.00745,
         "playoff_probability": 1.0,
-        "super_bowl_probability": 0.28731,
+        "super_bowl_probability": 0.27397,
         "team": "SF"
       },
       {
-        "conference_probability": 0.00924,
-        "division_probability": 0.12122,
-        "expected_wins": 7.24058,
-        "playoff_probability": 0.12238,
-        "super_bowl_probability": 0.00403,
+        "conference_probability": 0.00111,
+        "division_probability": 0.01781,
+        "expected_wins": 6.57542,
+        "playoff_probability": 0.01781,
+        "super_bowl_probability": 0.00047,
         "team": "TB"
       },
       {
         "conference_probability": 0.0,
         "division_probability": 0.0,
-        "expected_wins": 4.00101,
+        "expected_wins": 4.48533,
         "playoff_probability": 0.0,
         "super_bowl_probability": 0.0,
         "team": "TEN"
       },
       {
-        "conference_probability": 0.03063,
-        "division_probability": 0.47567,
-        "expected_wins": 8.66506,
-        "playoff_probability": 0.48106,
-        "super_bowl_probability": 0.01295,
+        "conference_probability": 0.01754,
+        "division_probability": 0.27431,
+        "expected_wins": 8.04674,
+        "playoff_probability": 0.27525,
+        "super_bowl_probability": 0.00729,
         "team": "WAS"
       }
     ],
@@ -25113,6 +25113,276 @@
           "expected_wins": 8.66506,
           "playoff_probability": 0.48106,
           "super_bowl_probability": 0.01295,
+          "team": "WAS"
+        }
+      ],
+      "tiebreaker_mode": "approximation_v0.1",
+      "week": 15
+    },
+    {
+      "archived_at": "2026-12-21T20:16:38.563957+00:00",
+      "as_of": "2026-12-21T20:12:45+00:00",
+      "forecast_fingerprint": "7d58d54c6d5b0bce127f50c61f16efaab1abfd24cf5b1c263a334094e4765165",
+      "kind": "season_probability_snapshot",
+      "model_version": "0.1.1",
+      "random_seed": 20260826,
+      "season": 2026,
+      "simulation_count": 100000,
+      "teams": [
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 5.48744,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "ARI"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 5.52806,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "ATL"
+        },
+        {
+          "conference_probability": 0.00063,
+          "division_probability": 0.0,
+          "expected_wins": 6.13669,
+          "playoff_probability": 0.00765,
+          "super_bowl_probability": 0.00021,
+          "team": "BAL"
+        },
+        {
+          "conference_probability": 0.32482,
+          "division_probability": 1.0,
+          "expected_wins": 13.80884,
+          "playoff_probability": 1.0,
+          "super_bowl_probability": 0.16132,
+          "team": "BUF"
+        },
+        {
+          "conference_probability": 0.09429,
+          "division_probability": 0.98219,
+          "expected_wins": 9.50347,
+          "playoff_probability": 0.98219,
+          "super_bowl_probability": 0.04326,
+          "team": "CAR"
+        },
+        {
+          "conference_probability": 0.06042,
+          "division_probability": 0.23066,
+          "expected_wins": 12.35006,
+          "playoff_probability": 0.95857,
+          "super_bowl_probability": 0.02621,
+          "team": "CHI"
+        },
+        {
+          "conference_probability": 0.18539,
+          "division_probability": 0.72221,
+          "expected_wins": 10.95439,
+          "playoff_probability": 0.95887,
+          "super_bowl_probability": 0.09639,
+          "team": "CIN"
+        },
+        {
+          "conference_probability": 0.03392,
+          "division_probability": 0.15692,
+          "expected_wins": 9.25905,
+          "playoff_probability": 0.61301,
+          "super_bowl_probability": 0.0123,
+          "team": "CLE"
+        },
+        {
+          "conference_probability": 0.00341,
+          "division_probability": 0.0377,
+          "expected_wins": 6.71232,
+          "playoff_probability": 0.0377,
+          "super_bowl_probability": 0.00153,
+          "team": "DAL"
+        },
+        {
+          "conference_probability": 0.13894,
+          "division_probability": 0.75032,
+          "expected_wins": 12.4364,
+          "playoff_probability": 1.0,
+          "super_bowl_probability": 0.05558,
+          "team": "DEN"
+        },
+        {
+          "conference_probability": 0.15475,
+          "division_probability": 0.60811,
+          "expected_wins": 12.80677,
+          "playoff_probability": 0.98849,
+          "super_bowl_probability": 0.08141,
+          "team": "DET"
+        },
+        {
+          "conference_probability": 0.01164,
+          "division_probability": 0.0,
+          "expected_wins": 9.70403,
+          "playoff_probability": 0.1374,
+          "super_bowl_probability": 0.00616,
+          "team": "GB"
+        },
+        {
+          "conference_probability": 0.00017,
+          "division_probability": 0.0,
+          "expected_wins": 6.48493,
+          "playoff_probability": 0.00305,
+          "super_bowl_probability": 4e-05,
+          "team": "HOU"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 5.31517,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "IND"
+        },
+        {
+          "conference_probability": 0.11989,
+          "division_probability": 1.0,
+          "expected_wins": 11.53791,
+          "playoff_probability": 1.0,
+          "super_bowl_probability": 0.04897,
+          "team": "JAX"
+        },
+        {
+          "conference_probability": 0.08737,
+          "division_probability": 0.24968,
+          "expected_wins": 11.16848,
+          "playoff_probability": 0.98084,
+          "super_bowl_probability": 0.03569,
+          "team": "KC"
+        },
+        {
+          "conference_probability": 0.00694,
+          "division_probability": 0.0,
+          "expected_wins": 9.22288,
+          "playoff_probability": 0.12766,
+          "super_bowl_probability": 0.00311,
+          "team": "LA"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 3.46336,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "LAC"
+        },
+        {
+          "conference_probability": 1e-05,
+          "division_probability": 0.0,
+          "expected_wins": 6.23207,
+          "playoff_probability": 0.00019,
+          "super_bowl_probability": 1e-05,
+          "team": "LV"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 2.08531,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "MIA"
+        },
+        {
+          "conference_probability": 0.06509,
+          "division_probability": 0.16123,
+          "expected_wins": 11.54911,
+          "playoff_probability": 0.98195,
+          "super_bowl_probability": 0.02838,
+          "team": "MIN"
+        },
+        {
+          "conference_probability": 0.09063,
+          "division_probability": 0.0,
+          "expected_wins": 9.07351,
+          "playoff_probability": 0.70603,
+          "super_bowl_probability": 0.04421,
+          "team": "NE"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 5.3152,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "NO"
+        },
+        {
+          "conference_probability": 0.03149,
+          "division_probability": 0.68799,
+          "expected_wins": 9.41867,
+          "playoff_probability": 0.6914,
+          "super_bowl_probability": 0.0118,
+          "team": "NYG"
+        },
+        {
+          "conference_probability": 0.0002,
+          "division_probability": 0.0,
+          "expected_wins": 6.51703,
+          "playoff_probability": 0.00289,
+          "super_bowl_probability": 8e-05,
+          "team": "NYJ"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 5.25372,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "PHI"
+        },
+        {
+          "conference_probability": 0.01803,
+          "division_probability": 0.12087,
+          "expected_wins": 9.7428,
+          "playoff_probability": 0.72747,
+          "super_bowl_probability": 0.00534,
+          "team": "PIT"
+        },
+        {
+          "conference_probability": 0.10051,
+          "division_probability": 0.0,
+          "expected_wins": 10.81739,
+          "playoff_probability": 0.80158,
+          "super_bowl_probability": 0.05627,
+          "team": "SEA"
+        },
+        {
+          "conference_probability": 0.45281,
+          "division_probability": 1.0,
+          "expected_wins": 15.00745,
+          "playoff_probability": 1.0,
+          "super_bowl_probability": 0.27397,
+          "team": "SF"
+        },
+        {
+          "conference_probability": 0.00111,
+          "division_probability": 0.01781,
+          "expected_wins": 6.57542,
+          "playoff_probability": 0.01781,
+          "super_bowl_probability": 0.00047,
+          "team": "TB"
+        },
+        {
+          "conference_probability": 0.0,
+          "division_probability": 0.0,
+          "expected_wins": 4.48533,
+          "playoff_probability": 0.0,
+          "super_bowl_probability": 0.0,
+          "team": "TEN"
+        },
+        {
+          "conference_probability": 0.01754,
+          "division_probability": 0.27431,
+          "expected_wins": 8.04674,
+          "playoff_probability": 0.27525,
+          "super_bowl_probability": 0.00729,
           "team": "WAS"
         }
       ],
