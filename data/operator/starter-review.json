@@ -1,14 +1,164 @@
 {
-  "cutoff": "2026-12-21T20:16:39.206397+00:00",
-  "draft_sha256": "5e6bc935e1964d0d1a70a2f695891785b33945afd7f180a28da85c609ad87643",
+  "cutoff": "2026-12-22T18:01:43.620947+00:00",
+  "draft_sha256": "c82623207ee9a8cb7edfdf6a129c458cfa9e9a490b7a891e521289021e3c9256",
   "games": {
-    "2026_15_NE_KC": {
+    "2026_16_ARI_NO": {
+      "approved": false,
+      "away_qb_id": "00-0039577",
+      "away_qb_name": "Kedon Slovis",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0039376",
+      "home_qb_name": "Spencer Rattler",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_BUF_DEN": {
+      "approved": false,
+      "away_qb_id": "00-0034857",
+      "away_qb_name": "Josh Allen",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0039732",
+      "home_qb_name": "Bo Nix",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_CAR_PIT": {
+      "approved": false,
+      "away_qb_id": "00-0039150",
+      "away_qb_name": "Bryce Young",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0040203",
+      "home_qb_name": "Will Howard",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_CIN_IND": {
+      "approved": false,
+      "away_qb_id": "00-0036442",
+      "away_qb_name": "Joe Burrow",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0039164",
+      "home_qb_name": "Anthony Richardson",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_CLE_BAL": {
+      "approved": false,
+      "away_qb_id": "00-0040668",
+      "away_qb_name": "Shedeur Sanders",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0033119",
+      "home_qb_name": "Jacoby Brissett",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_GB_CHI": {
+      "approved": false,
+      "away_qb_id": "00-0036264",
+      "away_qb_name": "Jordan Love",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0039918",
+      "home_qb_name": "Caleb Williams",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_HOU_PHI": {
+      "approved": false,
+      "away_qb_id": "00-0039163",
+      "away_qb_name": "C.J. Stroud",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0039398",
+      "home_qb_name": "Joe Milton III",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_JAX_DAL": {
+      "approved": false,
+      "away_qb_id": "00-0036971",
+      "away_qb_name": "Trevor Lawrence",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0033077",
+      "home_qb_name": "Dak Prescott",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_LAC_MIA": {
+      "approved": false,
+      "away_qb_id": "00-0036355",
+      "away_qb_name": "Justin Herbert",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0040014",
+      "home_qb_name": "Kyle McCord",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_LA_SEA": {
+      "approved": false,
+      "away_qb_id": "00-0026498",
+      "away_qb_name": "Matthew Stafford",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0034869",
+      "home_qb_name": "Sam Darnold",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_NE_NYJ": {
       "approved": false,
       "away_qb_id": "00-0038476",
       "away_qb_name": "Tommy DeVito",
       "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0030565",
+      "home_qb_name": "Geno Smith",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_NYG_DET": {
+      "approved": false,
+      "away_qb_id": "00-0039923",
+      "away_qb_name": "J.J. McCarthy",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0033106",
+      "home_qb_name": "Jared Goff",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_SF_KC": {
+      "approved": false,
+      "away_qb_id": "00-0037834",
+      "away_qb_name": "Brock Purdy",
+      "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0033873",
       "home_qb_name": "Patrick Mahomes",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_TB_ATL": {
+      "approved": false,
+      "away_qb_id": "00-0034855",
+      "away_qb_name": "Baker Mayfield",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0035710",
+      "home_qb_name": "Daniel Jones",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_TEN_LV": {
+      "approved": false,
+      "away_qb_id": "00-0040676",
+      "away_qb_name": "Cam Ward",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0041562",
+      "home_qb_name": "Fernando Mendoza",
+      "home_source": "nflverse_nfldata_games",
+      "status": "needs_review"
+    },
+    "2026_16_WAS_MIN": {
+      "approved": false,
+      "away_qb_id": "00-0039910",
+      "away_qb_name": "Jayden Daniels",
+      "away_source": "nflverse_nfldata_games",
+      "home_qb_id": "00-0029604",
+      "home_qb_name": "Kirk Cousins",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     }
@@ -16,6 +166,6 @@
   "kind": "starter_review",
   "reviewed_at": null,
   "reviewed_by": null,
-  "source_week": 15,
+  "source_week": 16,
   "status": "needs_review"
 }
