@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-23T17:57:25.479070+00:00",
-  "data_fetched_at": "2026-12-23T17:53:23.146749+00:00",
+  "cutoff": "2026-12-24T17:46:53.355495+00:00",
+  "data_fetched_at": "2026-12-24T17:42:15.158043+00:00",
   "data_quality": {
     "games": 2451,
     "mature_results_missing": 0,
@@ -318,7 +318,7 @@
   "input_hashes": {
     "schedule_rows": "d269066565b99332b9759fe4be1afafac6e11d8b1215177e7ba6d011195f87be",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "d71532e40bc22dc1347adf9181689a783e0ab1a70d62c60be8ea0e98cd660a3f"
+    "season_forecast_input": "d8888deff1459ff32ea8c937958260fcb61b462bf68a9572976511ec3a657aac"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",
