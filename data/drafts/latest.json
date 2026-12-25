@@ -1,53 +1,15 @@
 {
-  "cutoff": "2026-12-24T17:46:53.355495+00:00",
-  "data_fetched_at": "2026-12-24T17:42:15.158043+00:00",
+  "cutoff": "2026-12-25T17:47:07.343516+00:00",
+  "data_fetched_at": "2026-12-25T17:42:01.698289+00:00",
   "data_quality": {
-    "games": 2451,
+    "games": 2452,
     "mature_results_missing": 0,
-    "pbp_rows": 428354,
+    "pbp_rows": 428535,
     "qb_coverage": 1.0,
     "source_week": 22,
     "teams": 32
   },
   "forecasts": [
-    {
-      "away_qb_id": "00-0039163",
-      "away_qb_name": "C.J. Stroud",
-      "away_team": "HOU",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-24T23:45:00+00:00",
-      "game_id": "2026_16_HOU_PHI",
-      "gameday": "2026-12-24",
-      "home_qb_id": "00-0039398",
-      "home_qb_name": "Joe Milton III",
-      "home_team": "PHI",
-      "home_win_probability": 0.5332642845559774,
-      "kickoff": "2026-12-25T01:15:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0039163",
-      "probability_home_qb_id": "00-0039398",
-      "week": 16
-    },
-    {
-      "away_qb_id": "00-0036264",
-      "away_qb_name": "Jordan Love",
-      "away_team": "GB",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-25T16:30:00+00:00",
-      "game_id": "2026_16_GB_CHI",
-      "gameday": "2026-12-25",
-      "home_qb_id": "00-0039918",
-      "home_qb_name": "Caleb Williams",
-      "home_team": "CHI",
-      "home_win_probability": 0.405104429933879,
-      "kickoff": "2026-12-25T18:00:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0036264",
-      "probability_home_qb_id": "00-0039918",
-      "week": 16
-    },
     {
       "away_qb_id": "00-0034857",
       "away_qb_name": "Josh Allen",
@@ -60,7 +22,7 @@
       "home_qb_id": "00-0039732",
       "home_qb_name": "Bo Nix",
       "home_team": "DEN",
-      "home_win_probability": 0.4577009570854181,
+      "home_win_probability": 0.457700957085418,
       "kickoff": "2026-12-25T21:30:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0034857",
@@ -269,7 +231,7 @@
       "home_qb_id": "00-0033873",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.379507944551318,
+      "home_win_probability": 0.37950794455131787,
       "kickoff": "2026-12-27T21:25:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0037834",
@@ -316,9 +278,9 @@
     }
   ],
   "input_hashes": {
-    "schedule_rows": "d269066565b99332b9759fe4be1afafac6e11d8b1215177e7ba6d011195f87be",
+    "schedule_rows": "91feef1350e566ef48cb1287dcd24dfe3085f8ec5f9cb609424fa930738f2c1c",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "d8888deff1459ff32ea8c937958260fcb61b462bf68a9572976511ec3a657aac"
+    "season_forecast_input": "3590a405cf3c5c6211d81b88bd2dc020d6f43f553784109f10fb4c2ee85f5849"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",

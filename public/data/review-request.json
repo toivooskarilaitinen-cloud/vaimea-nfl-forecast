@@ -1,26 +1,6 @@
 {
-  "approval_deadline": "2026-12-24T23:45:00+00:00",
+  "approval_deadline": "2026-12-25T20:00:00+00:00",
   "games": [
-    {
-      "away_qb_name": "C.J. Stroud",
-      "away_team": "HOU",
-      "final_lock_at": "2026-12-24T23:45:00+00:00",
-      "game_id": "2026_16_HOU_PHI",
-      "home_qb_name": "Joe Milton III",
-      "home_team": "PHI",
-      "home_win_probability": 0.5332642845559774,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jordan Love",
-      "away_team": "GB",
-      "final_lock_at": "2026-12-25T16:30:00+00:00",
-      "game_id": "2026_16_GB_CHI",
-      "home_qb_name": "Caleb Williams",
-      "home_team": "CHI",
-      "home_win_probability": 0.405104429933879,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "Josh Allen",
       "away_team": "BUF",
@@ -28,7 +8,7 @@
       "game_id": "2026_16_BUF_DEN",
       "home_qb_name": "Bo Nix",
       "home_team": "DEN",
-      "home_win_probability": 0.4577009570854181,
+      "home_win_probability": 0.457700957085418,
       "qb_probability_match": true
     },
     {
@@ -138,7 +118,7 @@
       "game_id": "2026_16_SF_KC",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.379507944551318,
+      "home_win_probability": 0.37950794455131787,
       "qb_probability_match": true
     },
     {
@@ -162,7 +142,7 @@
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-24T17:46:53.355495+00:00",
+  "generated_at": "2026-12-25T17:47:07.343516+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 16,

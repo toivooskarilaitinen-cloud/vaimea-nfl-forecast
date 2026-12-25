@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-24T17:46:53.355495+00:00",
-  "draft_sha256": "a21eb895820b4de594feee02e60d2738cf28510f38e5735d76edfed1c92c83f5",
+  "cutoff": "2026-12-25T17:47:07.343516+00:00",
+  "draft_sha256": "00ecff5f270a8010cbfba34d9a65253b79d9145d4ecb2c9b5f5bc333a9ea0cec",
   "games": {
     "2026_16_ARI_NO": {
       "approved": false,
@@ -49,26 +49,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0033119",
       "home_qb_name": "Jacoby Brissett",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_16_GB_CHI": {
-      "approved": false,
-      "away_qb_id": "00-0036264",
-      "away_qb_name": "Jordan Love",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0039918",
-      "home_qb_name": "Caleb Williams",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_16_HOU_PHI": {
-      "approved": false,
-      "away_qb_id": "00-0039163",
-      "away_qb_name": "C.J. Stroud",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0039398",
-      "home_qb_name": "Joe Milton III",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
