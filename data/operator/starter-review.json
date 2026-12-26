@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-25T17:47:07.343516+00:00",
-  "draft_sha256": "00ecff5f270a8010cbfba34d9a65253b79d9145d4ecb2c9b5f5bc333a9ea0cec",
+  "cutoff": "2026-12-26T16:54:23.895202+00:00",
+  "draft_sha256": "639506877f590d7361b7cd8ac2648f5ff82bd6b9eda9359ed59091c62303f80e",
   "games": {
     "2026_16_ARI_NO": {
       "approved": false,
@@ -9,16 +9,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0039376",
       "home_qb_name": "Spencer Rattler",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_16_BUF_DEN": {
-      "approved": false,
-      "away_qb_id": "00-0034857",
-      "away_qb_name": "Josh Allen",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0039732",
-      "home_qb_name": "Bo Nix",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
@@ -69,16 +59,6 @@
       "away_source": "nflverse_nfldata_games",
       "home_qb_id": "00-0040014",
       "home_qb_name": "Kyle McCord",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
-    "2026_16_LA_SEA": {
-      "approved": false,
-      "away_qb_id": "00-0026498",
-      "away_qb_name": "Matthew Stafford",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0034869",
-      "home_qb_name": "Sam Darnold",
       "home_source": "nflverse_nfldata_games",
       "status": "needs_review"
     },
