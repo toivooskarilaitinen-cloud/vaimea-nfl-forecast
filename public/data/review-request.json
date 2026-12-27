@@ -1,86 +1,6 @@
 {
-  "approval_deadline": "2026-12-26T20:00:00+00:00",
+  "approval_deadline": "2026-12-27T19:35:00+00:00",
   "games": [
-    {
-      "away_qb_name": "Joe Burrow",
-      "away_team": "CIN",
-      "final_lock_at": "2026-12-26T20:00:00+00:00",
-      "game_id": "2026_16_CIN_IND",
-      "home_qb_name": "Anthony Richardson",
-      "home_team": "IND",
-      "home_win_probability": 0.34305585587982196,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Jayden Daniels",
-      "away_team": "WAS",
-      "final_lock_at": "2026-12-26T23:30:00+00:00",
-      "game_id": "2026_16_WAS_MIN",
-      "home_qb_name": "Kirk Cousins",
-      "home_team": "MIN",
-      "home_win_probability": 0.5157085341365185,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Kedon Slovis",
-      "away_team": "ARI",
-      "final_lock_at": "2026-12-27T16:30:00+00:00",
-      "game_id": "2026_16_ARI_NO",
-      "home_qb_name": "Spencer Rattler",
-      "home_team": "NO",
-      "home_win_probability": 0.5964852819651465,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Bryce Young",
-      "away_team": "CAR",
-      "final_lock_at": "2026-12-27T16:30:00+00:00",
-      "game_id": "2026_16_CAR_PIT",
-      "home_qb_name": "Will Howard",
-      "home_team": "PIT",
-      "home_win_probability": 0.44967467345776574,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Shedeur Sanders",
-      "away_team": "CLE",
-      "final_lock_at": "2026-12-27T16:30:00+00:00",
-      "game_id": "2026_16_CLE_BAL",
-      "home_qb_name": "Jacoby Brissett",
-      "home_team": "BAL",
-      "home_win_probability": 0.5754855719940785,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Justin Herbert",
-      "away_team": "LAC",
-      "final_lock_at": "2026-12-27T16:30:00+00:00",
-      "game_id": "2026_16_LAC_MIA",
-      "home_qb_name": "Kyle McCord",
-      "home_team": "MIA",
-      "home_win_probability": 0.3750644685936679,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Tommy DeVito",
-      "away_team": "NE",
-      "final_lock_at": "2026-12-27T16:30:00+00:00",
-      "game_id": "2026_16_NE_NYJ",
-      "home_qb_name": "Geno Smith",
-      "home_team": "NYJ",
-      "home_win_probability": 0.653614953214042,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Baker Mayfield",
-      "away_team": "TB",
-      "final_lock_at": "2026-12-27T16:30:00+00:00",
-      "game_id": "2026_16_TB_ATL",
-      "home_qb_name": "Daniel Jones",
-      "home_team": "ATL",
-      "home_win_probability": 0.5259359353737021,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "Cam Ward",
       "away_team": "TEN",
@@ -88,7 +8,7 @@
       "game_id": "2026_16_TEN_LV",
       "home_qb_name": "Fernando Mendoza",
       "home_team": "LV",
-      "home_win_probability": 0.5034279688081627,
+      "home_win_probability": 0.5105599897511631,
       "qb_probability_match": true
     },
     {
@@ -98,7 +18,7 @@
       "game_id": "2026_16_SF_KC",
       "home_qb_name": "Patrick Mahomes",
       "home_team": "KC",
-      "home_win_probability": 0.38289917420323516,
+      "home_win_probability": 0.3905893134899334,
       "qb_probability_match": true
     },
     {
@@ -108,7 +28,7 @@
       "game_id": "2026_16_JAX_DAL",
       "home_qb_name": "Dak Prescott",
       "home_team": "DAL",
-      "home_win_probability": 0.5719113607004229,
+      "home_win_probability": 0.5754582265570063,
       "qb_probability_match": true
     },
     {
@@ -118,11 +38,11 @@
       "game_id": "2026_16_NYG_DET",
       "home_qb_name": "Jared Goff",
       "home_team": "DET",
-      "home_win_probability": 0.7194246355950368,
+      "home_win_probability": 0.7160078992285499,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-26T16:54:23.895202+00:00",
+  "generated_at": "2026-12-27T17:25:40.113839+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 16,
