@@ -1,36 +1,6 @@
 {
-  "approval_deadline": "2026-12-27T19:35:00+00:00",
+  "approval_deadline": "2026-12-28T23:45:00+00:00",
   "games": [
-    {
-      "away_qb_name": "Cam Ward",
-      "away_team": "TEN",
-      "final_lock_at": "2026-12-27T19:35:00+00:00",
-      "game_id": "2026_16_TEN_LV",
-      "home_qb_name": "Fernando Mendoza",
-      "home_team": "LV",
-      "home_win_probability": 0.5105599897511631,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Brock Purdy",
-      "away_team": "SF",
-      "final_lock_at": "2026-12-27T19:55:00+00:00",
-      "game_id": "2026_16_SF_KC",
-      "home_qb_name": "Patrick Mahomes",
-      "home_team": "KC",
-      "home_win_probability": 0.3905893134899334,
-      "qb_probability_match": true
-    },
-    {
-      "away_qb_name": "Trevor Lawrence",
-      "away_team": "JAX",
-      "final_lock_at": "2026-12-27T23:50:00+00:00",
-      "game_id": "2026_16_JAX_DAL",
-      "home_qb_name": "Dak Prescott",
-      "home_team": "DAL",
-      "home_win_probability": 0.5754582265570063,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "J.J. McCarthy",
       "away_team": "NYG",
@@ -38,11 +8,11 @@
       "game_id": "2026_16_NYG_DET",
       "home_qb_name": "Jared Goff",
       "home_team": "DET",
-      "home_win_probability": 0.7160078992285499,
+      "home_win_probability": 0.7048414656363609,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-27T17:25:40.113839+00:00",
+  "generated_at": "2026-12-28T21:31:19.344582+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 16,
