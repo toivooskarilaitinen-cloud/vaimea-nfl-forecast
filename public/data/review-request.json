@@ -8,7 +8,7 @@
       "game_id": "2026_17_BAL_CIN",
       "home_qb_name": "Joe Burrow",
       "home_team": "CIN",
-      "home_win_probability": 0.7213771804394626,
+      "home_win_probability": 0.7192081957314729,
       "qb_probability_match": true
     },
     {
@@ -18,7 +18,7 @@
       "game_id": "2026_17_WAS_JAX",
       "home_qb_name": "Trevor Lawrence",
       "home_team": "JAX",
-      "home_win_probability": 0.5464476065932371,
+      "home_win_probability": 0.5455754766145056,
       "qb_probability_match": true
     },
     {
@@ -28,7 +28,7 @@
       "game_id": "2026_17_KC_LAC",
       "home_qb_name": "Justin Herbert",
       "home_team": "LAC",
-      "home_win_probability": 0.48073854344353134,
+      "home_win_probability": 0.4803931975260658,
       "qb_probability_match": true
     },
     {
@@ -38,7 +38,7 @@
       "game_id": "2026_17_BUF_MIA",
       "home_qb_name": "Kyle McCord",
       "home_team": "MIA",
-      "home_win_probability": 0.28406637315286704,
+      "home_win_probability": 0.28657178154308144,
       "qb_probability_match": true
     },
     {
@@ -48,7 +48,7 @@
       "game_id": "2026_17_IND_CLE",
       "home_qb_name": "Shedeur Sanders",
       "home_team": "CLE",
-      "home_win_probability": 0.6228348729314407,
+      "home_win_probability": 0.6206076052431773,
       "qb_probability_match": true
     },
     {
@@ -58,7 +58,7 @@
       "game_id": "2026_17_LA_TB",
       "home_qb_name": "Baker Mayfield",
       "home_team": "TB",
-      "home_win_probability": 0.5581611300130801,
+      "home_win_probability": 0.5552164944140465,
       "qb_probability_match": true
     },
     {
@@ -68,7 +68,7 @@
       "game_id": "2026_17_MIN_NYJ",
       "home_qb_name": "Geno Smith",
       "home_team": "NYJ",
-      "home_win_probability": 0.696708530367054,
+      "home_win_probability": 0.691189909769115,
       "qb_probability_match": true
     },
     {
@@ -78,7 +78,7 @@
       "game_id": "2026_17_NO_ATL",
       "home_qb_name": "Daniel Jones",
       "home_team": "ATL",
-      "home_win_probability": 0.4306601991529154,
+      "home_win_probability": 0.4375010525577315,
       "qb_probability_match": true
     },
     {
@@ -88,7 +88,7 @@
       "game_id": "2026_17_NYG_DAL",
       "home_qb_name": "Dak Prescott",
       "home_team": "DAL",
-      "home_win_probability": 0.663647439030507,
+      "home_win_probability": 0.6958730451615035,
       "qb_probability_match": true
     },
     {
@@ -98,7 +98,7 @@
       "game_id": "2026_17_PIT_TEN",
       "home_qb_name": "Cam Ward",
       "home_team": "TEN",
-      "home_win_probability": 0.5873626356364919,
+      "home_win_probability": 0.5856732730989392,
       "qb_probability_match": true
     },
     {
@@ -108,7 +108,7 @@
       "game_id": "2026_17_SEA_CAR",
       "home_qb_name": "Bryce Young",
       "home_team": "CAR",
-      "home_win_probability": 0.5072728994207596,
+      "home_win_probability": 0.5085392979296057,
       "qb_probability_match": true
     },
     {
@@ -118,7 +118,7 @@
       "game_id": "2026_17_LV_ARI",
       "home_qb_name": "Kedon Slovis",
       "home_team": "ARI",
-      "home_win_probability": 0.4975190452484341,
+      "home_win_probability": 0.501436819357203,
       "qb_probability_match": true
     },
     {
@@ -128,7 +128,7 @@
       "game_id": "2026_17_DET_CHI",
       "home_qb_name": "Caleb Williams",
       "home_team": "CHI",
-      "home_win_probability": 0.47126779724145046,
+      "home_win_probability": 0.4593766485788193,
       "qb_probability_match": true
     },
     {
@@ -138,7 +138,7 @@
       "game_id": "2026_17_PHI_SF",
       "home_qb_name": "Brock Purdy",
       "home_team": "SF",
-      "home_win_probability": 0.6685115952080168,
+      "home_win_probability": 0.6696880919737002,
       "qb_probability_match": true
     },
     {
@@ -148,7 +148,7 @@
       "game_id": "2026_17_DEN_NE",
       "home_qb_name": "Tommy DeVito",
       "home_team": "NE",
-      "home_win_probability": 0.4028183941279008,
+      "home_win_probability": 0.40568859043157407,
       "qb_probability_match": true
     },
     {
@@ -158,11 +158,11 @@
       "game_id": "2026_17_HOU_GB",
       "home_qb_name": "Jordan Love",
       "home_team": "GB",
-      "home_win_probability": 0.6459579222082178,
+      "home_win_probability": 0.6447385684076323,
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-29T18:52:21.968381+00:00",
+  "generated_at": "2026-12-30T20:55:02.981869+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 17,
