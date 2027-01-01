@@ -1,34 +1,15 @@
 {
-  "cutoff": "2026-12-31T18:44:36.922170+00:00",
-  "data_fetched_at": "2026-12-31T18:40:54.282362+00:00",
+  "cutoff": "2027-01-01T18:56:09.367451+00:00",
+  "data_fetched_at": "2027-01-01T18:51:13.061072+00:00",
   "data_quality": {
-    "games": 2467,
+    "games": 2468,
     "mature_results_missing": 0,
-    "pbp_rows": 431119,
+    "pbp_rows": 431312,
     "qb_coverage": 1.0,
     "source_week": 22,
     "teams": 32
   },
   "forecasts": [
-    {
-      "away_qb_id": "00-0033119",
-      "away_qb_name": "Jacoby Brissett",
-      "away_team": "BAL",
-      "change_reason": "scheduled_production_snapshot",
-      "completed": false,
-      "final_lock_at": "2026-12-31T23:45:00+00:00",
-      "game_id": "2026_17_BAL_CIN",
-      "gameday": "2026-12-31",
-      "home_qb_id": "00-0036442",
-      "home_qb_name": "Joe Burrow",
-      "home_team": "CIN",
-      "home_win_probability": 0.7187667948681189,
-      "kickoff": "2027-01-01T01:15:00+00:00",
-      "neutral_site": false,
-      "probability_away_qb_id": "00-0033119",
-      "probability_home_qb_id": "00-0036442",
-      "week": 17
-    },
     {
       "away_qb_id": "00-0039910",
       "away_qb_name": "Jayden Daniels",
@@ -41,7 +22,7 @@
       "home_qb_id": "00-0036971",
       "home_qb_name": "Trevor Lawrence",
       "home_team": "JAX",
-      "home_win_probability": 0.5447231111754484,
+      "home_win_probability": 0.5447231111754485,
       "kickoff": "2027-01-02T21:30:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0039910",
@@ -212,7 +193,7 @@
       "home_qb_id": "00-0039150",
       "home_qb_name": "Bryce Young",
       "home_team": "CAR",
-      "home_win_probability": 0.5085786361294219,
+      "home_win_probability": 0.508578636129422,
       "kickoff": "2027-01-03T18:00:00+00:00",
       "neutral_site": false,
       "probability_away_qb_id": "00-0034869",
@@ -318,7 +299,7 @@
   "input_hashes": {
     "schedule_rows": "91feef1350e566ef48cb1287dcd24dfe3085f8ec5f9cb609424fa930738f2c1c",
     "schedule_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "season_forecast_input": "8e4411078a54c8cdb074d14957eefd7ff1ea3499fb380fd623102ee6692d6330"
+    "season_forecast_input": "4fb82d74783031766cb194c103900c311a04b132187b8a143bfdadf4ed7f8250"
   },
   "kind": "forecast_draft",
   "model_version": "0.1.1",

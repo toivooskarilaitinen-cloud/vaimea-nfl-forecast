@@ -1,17 +1,7 @@
 {
-  "cutoff": "2026-12-31T18:44:36.922170+00:00",
-  "draft_sha256": "966ac27c493f5907df4b636c6ad434eaf2791ce4f89b3473c8ad18f30ab163e1",
+  "cutoff": "2027-01-01T18:56:09.367451+00:00",
+  "draft_sha256": "65f6036709612c27026bddd0bfa36d2bccc58ddff172b548ece6509761b26e14",
   "games": {
-    "2026_17_BAL_CIN": {
-      "approved": false,
-      "away_qb_id": "00-0033119",
-      "away_qb_name": "Jacoby Brissett",
-      "away_source": "nflverse_nfldata_games",
-      "home_qb_id": "00-0036442",
-      "home_qb_name": "Joe Burrow",
-      "home_source": "nflverse_nfldata_games",
-      "status": "needs_review"
-    },
     "2026_17_BUF_MIA": {
       "approved": false,
       "away_qb_id": "00-0034857",

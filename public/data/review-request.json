@@ -1,16 +1,6 @@
 {
-  "approval_deadline": "2026-12-31T23:45:00+00:00",
+  "approval_deadline": "2027-01-02T20:00:00+00:00",
   "games": [
-    {
-      "away_qb_name": "Jacoby Brissett",
-      "away_team": "BAL",
-      "final_lock_at": "2026-12-31T23:45:00+00:00",
-      "game_id": "2026_17_BAL_CIN",
-      "home_qb_name": "Joe Burrow",
-      "home_team": "CIN",
-      "home_win_probability": 0.7187667948681189,
-      "qb_probability_match": true
-    },
     {
       "away_qb_name": "Jayden Daniels",
       "away_team": "WAS",
@@ -18,7 +8,7 @@
       "game_id": "2026_17_WAS_JAX",
       "home_qb_name": "Trevor Lawrence",
       "home_team": "JAX",
-      "home_win_probability": 0.5447231111754484,
+      "home_win_probability": 0.5447231111754485,
       "qb_probability_match": true
     },
     {
@@ -108,7 +98,7 @@
       "game_id": "2026_17_SEA_CAR",
       "home_qb_name": "Bryce Young",
       "home_team": "CAR",
-      "home_win_probability": 0.5085786361294219,
+      "home_win_probability": 0.508578636129422,
       "qb_probability_match": true
     },
     {
@@ -162,7 +152,7 @@
       "qb_probability_match": true
     }
   ],
-  "generated_at": "2026-12-31T18:44:36.922170+00:00",
+  "generated_at": "2027-01-01T18:56:09.367451+00:00",
   "kind": "qb_review_request",
   "review_needed": true,
   "source_week": 17,
